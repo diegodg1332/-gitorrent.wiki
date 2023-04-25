@@ -5,3 +5,6 @@ Welcome to the -gitorrent wiki!
 * git commit -m "comentario"
 * git push
 * git pull
+
+<b>git push --all</b>
+<p>Pushea todas las ramas</p> 
