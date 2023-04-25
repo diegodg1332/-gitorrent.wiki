@@ -6,5 +6,7 @@ Welcome to the -gitorrent wiki!
 * git push
 * git pull
 
-<b>git push --all</b>
+<h2><b>git push --all</b></h2>
 <p>Pushea todas las ramas</p> 
+
+<h2><b>Comando para que el log muestre las ramas por colores</b></h2>
