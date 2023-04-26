@@ -2,10 +2,18 @@ Welcome to the -gitorrent wiki!
 
 *** * Comandos basicos de Git:**
 * git add . <br>
-* git commit -m "comentario"
-* git push
-* git pull
-* git log
+* git push: Mandar archivos de local a GitHub
+* git pull: Mandar archivos de GitHub a local
+* git log: Ver los logs 
+* git status: observar el estado
+* git --help: (AYUDA)
+* git init: Iniciar un repositorio
+* git branch: mirar las ramas que tienes creadas
+* git branch -m: Cambias el nombre a una rama
+* git commit -m "Nombre del commit" 
+* git commit --amend -m "Nombre del commit": Si te equivocas y escribes mal el mensaje puedes usar(en el ultimo comit hecho)
+
+* git checkout <Nombre de la rama>: moverse entre ramas
 
 <h3><b>git push --all</b></h3>
 <p>Pushea todas las ramas</p> 
@@ -15,3 +23,5 @@ Welcome to the -gitorrent wiki!
 
 <h3> git push --set-upstream origin _<nombre>_
 <p>Asocia una rama local con una rama remota existente</p>
+
+
