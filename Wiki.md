@@ -4,7 +4,8 @@ Nuestro nombre ha nacido de un increíble brainstorming en común después del p
 
 <h1>Wiki Técnica</h1>
 <h2>Organigrama TIC</h2>
-![organigrama](https://user-images.githubusercontent.com/131359837/234865396-0d272ebd-6ea5-4fd0-bb8c-07a929c983a2.png)
+
+![organigrama](https://user-images.githubusercontent.com/131359837/234939808-dc0959ad-ea64-4484-8b5c-cbd1e21b25ce.png)
 
 
 
