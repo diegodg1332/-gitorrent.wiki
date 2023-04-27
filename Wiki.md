@@ -42,12 +42,7 @@ Nuestro nombre ha nacido de un increíble brainstorming en común después del p
      vez que se implementa.</p>
      <!--insertar imagen aqui-->
 
-     <br>
-     <p>IaC es una práctica clave de DevOps y un componente de entrega continua. Con IaC, los equipos de DevOps pueden 
-        trabajar conjuntamente con un conjunto unificado de
-         prácticas y herramientas para ofrecer aplicaciones y
-          su infraestructura auxiliar de forma rápida y
-           confiable a escala.</p>
+   
 <div id="DevOps"><h2>DevOps</h2></div>
 <p>DevOps acelera la entrega de software de alta calidad combinando y 
     automatizando el trabajo de los equipos de desarrollo de software y
