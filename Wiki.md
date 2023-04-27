@@ -3,14 +3,21 @@
 Nuestro nombre ha nacido de un increíble brainstorming en común después del primer café. Combinamos el nombre de  Git, el progrma creado por Linus Torvalds y torrent, nuestra forma favorita de compartir archivos. Todos odiamos git (por el momento) y todos amamos usar torrents ;)
 
 <h1>Wiki Técnica</h1>
+<h2>Organigrama TIC</h2>
+![organigrama](https://user-images.githubusercontent.com/131359837/234852695-51c7e8c9-c308-4a28-9292-8a57c198e409.png)
+
 <h2>SaaS</h2>
 <!--insertar aqui una imagen-->
+![saas](https://user-images.githubusercontent.com/131359837/234852060-199c8ccd-f7d1-46fe-a730-32e3914765f4.png)
+
 <p>El software como servicio (SaaS) es un modelo de software basado en la nube que 
     ofrece aplicaciones a los usuarios finales a través de un navegador de Internet. 
     Los proveedores de SaaS alojan servicios y 
     aplicaciones para que los clientes puedan acceder a ellos bajo demanda.</p>
 <h2>PaaS</h2>
 <!--insertar aqui una imagen-->
+![paas](https://user-images.githubusercontent.com/131359837/234852130-e663c0af-3df9-4d7f-859b-390aa6db49b6.jpg)
+
 <p>Plataforma como servicio (PaaS) es un entorno en la nube integral que incluye 
     todo lo que los desarrolladores necesitan para crear, ejecutar y gestionar aplicaciones, 
     desde servidores y sistemas operativos hasta redes, almacenamiento, 
@@ -18,6 +25,8 @@ Nuestro nombre ha nacido de un increíble brainstorming en común después del p
 <br>
 <h2>IaaS</h2>
  <!--insertar aqui una imagen-->
+![saas,paas,iaas](https://user-images.githubusercontent.com/131359837/234852397-79991b22-ac4a-4a3d-8e67-aa72a073eaa8.png)
+
 <p>La infraestructura como servicio (IaaS) es un modelo de servicio 
     en la nube que ofrece recursos de infraestructura bajo demanda, como computación, 
     almacenamiento, redes y virtualización, a empresas y particulares a través de la nube.</p>
@@ -31,6 +40,7 @@ Nuestro nombre ha nacido de un increíble brainstorming en común después del p
      mismo binario, un modelo de IaC genera el mismo entorno cada 
      vez que se implementa.</p>
      <!--insertar imagen aqui-->
+
      <br>
      <p>IaC es una práctica clave de DevOps y un componente de entrega continua. Con IaC, los equipos de DevOps pueden 
         trabajar conjuntamente con un conjunto unificado de
