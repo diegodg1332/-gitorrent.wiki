@@ -17,3 +17,6 @@ Nuestro nombre ha nacido de un increíble brainstorming en común después del p
     mediante la automatización y la integración de las tareas de los equipos de 
     desarrollo y operaciones de TI,
      dos grupos que tradicionalmente operan por separado o en silos.</p>
+<br>
+<p>los mejores procesos y culturas de DevOps se extienden más allá del desarrollo y las operaciones para incorporar entradas de todas las partes interesadas de la aplicación (como diseño de plataforma e infraestructura, seguridad, conformidad, gobierno, gestión de riesgos, línea de negocio, usuarios finales y clientes) en el ciclo de vida de desarrollo de software. </p>
+
