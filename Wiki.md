@@ -11,7 +11,8 @@ Nuestro nombre ha nacido de un increíble brainstorming en común después del p
 
 <h2>SaaS</h2>
 <!--insertar aqui una imagen-->
-![saas](https://user-images.githubusercontent.com/131359837/234852060-199c8ccd-f7d1-46fe-a730-32e3914765f4.png)
+![saas](https://user-images.githubusercontent.com/131359837/234939934-ae1f5e8b-2bc1-4166-a939-a9b2eea1085b.png)
+
 
 <p>El software como servicio (SaaS) es un modelo de software basado en la nube que 
     ofrece aplicaciones a los usuarios finales a través de un navegador de Internet. 
@@ -19,7 +20,8 @@ Nuestro nombre ha nacido de un increíble brainstorming en común después del p
     aplicaciones para que los clientes puedan acceder a ellos bajo demanda.</p>
 <h2>PaaS</h2>
 <!--insertar aqui una imagen-->
-![paas](https://user-images.githubusercontent.com/131359837/234852130-e663c0af-3df9-4d7f-859b-390aa6db49b6.jpg)
+
+![paas](https://user-images.githubusercontent.com/131359837/234939960-f330e8ca-af9b-4dfc-8f28-5574b199a12a.jpg)
 
 <p>Plataforma como servicio (PaaS) es un entorno en la nube integral que incluye 
     todo lo que los desarrolladores necesitan para crear, ejecutar y gestionar aplicaciones, 
@@ -28,7 +30,7 @@ Nuestro nombre ha nacido de un increíble brainstorming en común después del p
 <br>
 <h2>IaaS</h2>
  <!--insertar aqui una imagen-->
-![saas,paas,iaas](https://user-images.githubusercontent.com/131359837/234852397-79991b22-ac4a-4a3d-8e67-aa72a073eaa8.png)
+![saas,paas,iaas](https://user-images.githubusercontent.com/131359837/234939985-5aeffdd6-a0e3-4c2b-8e65-0b9e240d0499.png)
 
 <p>La infraestructura como servicio (IaaS) es un modelo de servicio 
     en la nube que ofrece recursos de infraestructura bajo demanda, como computación, 
@@ -50,7 +52,8 @@ Nuestro nombre ha nacido de un increíble brainstorming en común después del p
     automatizando el trabajo de los equipos de desarrollo de software y
      de operaciones de TI.</p>
      <br>
-<img src="/imagenes_wiki/DevOps1.png">
+![DevOps1](https://user-images.githubusercontent.com/131359837/234940060-bcec20ff-f1eb-4dc5-a365-f3b95623e693.png)
+
 <br>
 <p>DevOps describe un proceso de desarrollo de software y un cambio de cultura 
     de la organización que acelera la entrega de software de alta calidad 
