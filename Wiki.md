@@ -4,5 +4,14 @@ Nuestro nombre ha nacido de un increíble brainstorming en común después del p
 
 <h1>Wiki Técnica</h1>
 <h2>DevOps</h2>
-<p>DevOps acelera la entrega de software de alta calidad combinando y automatizando el trabajo de los equipos de desarrollo de software y de operaciones de TI.</p>
-<p>![DevOps](C:\Users\anadsanc\OneDrive - Capgemini\Pictures\imagenes_wiki)<p>
+<p>DevOps acelera la entrega de software de alta calidad combinando y 
+    automatizando el trabajo de los equipos de desarrollo de software y
+     de operaciones de TI.</p>
+     <br>
+<img src="/imagenes_wiki/DevOps1.png">
+<br>
+<p>DevOps describe un proceso de desarrollo de software y un cambio de cultura 
+    de la organización que acelera la entrega de software de alta calidad 
+    mediante la automatización y la integración de las tareas de los equipos de 
+    desarrollo y operaciones de TI,
+     dos grupos que tradicionalmente operan por separado o en silos.</p>
