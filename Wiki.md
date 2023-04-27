@@ -8,11 +8,12 @@ Nuestro nombre ha nacido de un increíble brainstorming en común después del p
     automatizando el trabajo de los equipos de desarrollo de software y
      de operaciones de TI.</p>
      <br>
-<img src="/imagenes_wiki/DevOps1.png">
+
+![DevOps1](https://user-images.githubusercontent.com/131359837/234795134-0ae4ec0a-3151-4537-8e42-7cd10412d79b.png)
+
 <br>
 <p>DevOps describe un proceso de desarrollo de software y un cambio de cultura 
     de la organización que acelera la entrega de software de alta calidad 
     mediante la automatización y la integración de las tareas de los equipos de 
     desarrollo y operaciones de TI,
      dos grupos que tradicionalmente operan por separado o en silos.</p>
-![](https://www.google.com/url?sa=i&url=https%3A%2F%2Forangematter.solarwinds.com%2F2022%2F03%2F21%2Fwhat-is-devops%2F&psig=AOvVaw2RBtUzLzVun9vFwQCC-IK7&ust=1682666677409000&source=images&cd=vfe&ved=0CA4QjRxqFwoTCJCmnoDEyf4CFQAAAAAdAAAAABAR)
