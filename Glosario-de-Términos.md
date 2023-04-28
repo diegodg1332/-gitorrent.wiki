@@ -16,6 +16,9 @@ Welcome to the -gitorrent wiki!
 * git checkout <Nombre de la rama>: moverse entre ramas
 
 <h3><b>git push --all</b></h3>
+
+
+
 <p>Pushea todas las ramas</p> 
 
 <h3><b>Comando para que el log muestre las ramas por colores</b></h3>
@@ -24,4 +27,10 @@ Welcome to the -gitorrent wiki!
 <h3> git push --set-upstream origin _<nombre>_
 <p>Asocia una rama local con una rama remota existente</p>
 
+<h2>*Vocabulario*</h2>
 
+DataSource- conecta una servidor de aplicación con una base de datos 
+
+Backend - Es donde se ejecuta el código 
+
+Clusterizacion - Replica la configuración de los servidor es decir una asociación de servidores 
