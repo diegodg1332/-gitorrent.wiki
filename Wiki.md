@@ -60,4 +60,15 @@ Nuestro nombre ha nacido de un increíble brainstorming en común después del p
     mediante la automatización y la integración de las tareas de los equipos de 
     desarrollo y operaciones de TI,
      dos grupos que tradicionalmente operan por separado o en silos.</p>
- 
+ <br>
+<h2>Deduplicación de datos</h2>
+
+<p>La deduplicación de datos en una red SAN (Storage Area Network) es un proceso mediante el cual se eliminan copias redundantes de datos almacenados en el sistema de almacenamiento, lo que resulta en una reducción significativa del espacio de almacenamiento necesario para almacenar los datos.</p>
+
+<p>Cuando se utiliza una SAN para almacenar datos, a menudo hay múltiples copias de los mismos datos almacenados en diferentes ubicaciones, como en los backups, snapshots, réplicas de datos y versiones antiguas de los archivos. Estas copias redundantes consumen espacio de almacenamiento, lo que puede aumentar los costos y reducir el rendimiento del almacenamiento.</p>
+
+<p>La deduplicación de datos en una red SAN utiliza técnicas avanzadas para identificar y eliminar copias duplicadas de datos almacenados. Cuando se aplica la deduplicación a un conjunto de datos, se identifican las partes de los datos que son idénticas y se conserva solo una copia de esas partes. Las copias redundantes de estas partes se eliminan, lo que permite un uso más eficiente del espacio de almacenamiento y una reducción significativa en el tamaño total de los datos almacenados.</p>
+
+<p>La deduplicación de datos en una SAN puede realizarse en diferentes niveles del sistema de almacenamiento, como en el nivel del bloque, del archivo o del sistema de archivos. La deduplicación a nivel de bloque es la forma más común de deduplicación en una SAN, donde los bloques de datos se analizan y se eliminan las copias duplicadas.</p>
+
+<p>En resumen, la deduplicación de datos en una red SAN es una técnica importante para optimizar el uso del espacio de almacenamiento y reducir los costos de almacenamiento de datos en una organización.</p>
