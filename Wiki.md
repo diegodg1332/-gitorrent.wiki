@@ -72,3 +72,23 @@ Nuestro nombre ha nacido de un increíble brainstorming en común después del p
 <p>La deduplicación de datos en una SAN puede realizarse en diferentes niveles del sistema de almacenamiento, como en el nivel del bloque, del archivo o del sistema de archivos. La deduplicación a nivel de bloque es la forma más común de deduplicación en una SAN, donde los bloques de datos se analizan y se eliminan las copias duplicadas.</p>
 
 <p>En resumen, la deduplicación de datos en una red SAN es una técnica importante para optimizar el uso del espacio de almacenamiento y reducir los costos de almacenamiento de datos en una organización.</p>
+<b>
+<h2>Red SAN (Storage Area Network)</h2>
+<p>Una red SAN (Storage Area Network) es un tipo de red de almacenamiento que se utiliza para conectar dispositivos de almacenamiento, como discos duros, cintas magnéticas y unidades de estado sólido (SSD), a servidores y estaciones de trabajo. En una red SAN, los dispositivos de almacenamiento se conectan a través de una red de alta velocidad dedicada y separada de la red de computadoras convencional.</p>
+
+<p>La arquitectura de una red SAN se compone de los siguientes elementos:</p>
+
+* Dispositivos de almacenamiento: como discos duros y matrices de discos, que proporcionan capacidad de almacenamiento a la red.
+
+* Hosts: servidores y estaciones de trabajo que acceden a los dispositivos de almacenamiento a través de la red SAN.
+
+* Switches SAN: que se utilizan para conectar los dispositivos de almacenamiento y los hosts en la red.
+
+* Cableado: que conecta los dispositivos de almacenamiento, los hosts y los switches SAN.
+
+<p>La principal ventaja de una red SAN es que proporciona un alto rendimiento y una gran capacidad de almacenamiento que se pueden compartir entre varios hosts. Además, la separación de la red SAN de la red de computadoras convencional también mejora la seguridad y la disponibilidad de los datos almacenados.</p>
+
+<p>Aquí hay un ejemplo visual de una red SAN básica:</p>
+
+![San](https://user-images.githubusercontent.com/131359837/235902738-b835a801-250b-4c27-80eb-b650c40fc4bd.png)
+
