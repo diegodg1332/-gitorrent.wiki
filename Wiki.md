@@ -92,3 +92,12 @@ Nuestro nombre ha nacido de un increíble brainstorming en común después del p
 
 ![San](https://user-images.githubusercontent.com/131359837/235902738-b835a801-250b-4c27-80eb-b650c40fc4bd.png)
 
+<b>
+<h2>Fibra Óptica Oscura</h2>
+<p>La fibra óptica oscura se utiliza como una medida de respaldo o contingencia para garantizar la disponibilidad de la red en caso de que se produzcan fallas o interrupciones en otras partes de la red. </p>
+
+<p>Por ejemplo, si un enlace de fibra óptica activo falla en una red, los datos pueden ser redirigidos a través de la fibra óptica oscura para garantizar que la comunicación continúe sin interrupción. Además, la fibra óptica oscura también puede proporcionar una ruta alternativa para la transmisión de datos en caso de congestión o saturación de la red.</p>
+
+<p>La fibra óptica oscura también puede ser utilizada por los proveedores de servicios de telecomunicaciones para ofrecer servicios de alquiler de capacidad de fibra óptica a otras empresas que deseen utilizar la red para sus propios fines.</p>
+<br>
+<br>
