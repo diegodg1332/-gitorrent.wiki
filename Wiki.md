@@ -4,8 +4,9 @@ Nuestro nombre ha nacido de un increíble brainstorming en común después del p
 
 <h1>Wiki Técnica</h1>
 <h2>Organigrama TIC</h2>
-![organigrama](C:\Users\anadsanc\OneDrive - Capgemini\Pictures\imagenes_wiki\organigrama.png)
 
+
+![organigrama](https://user-images.githubusercontent.com/131359837/236206871-88e6495f-72ed-4910-abfd-5196aa7c4367.png)
 
 
 <h2>SaaS</h2>
@@ -16,7 +17,7 @@ Nuestro nombre ha nacido de un increíble brainstorming en común después del p
     aplicaciones para que los clientes puedan acceder a ellos bajo demanda.</p>
 <p>Un ejemplo de SaaS es  <a  href="#coveo">COVEO</a></p>
 <h2>PaaS</h2>
-<!--insertar aqui una imagen-->
+
 
 ![paas](https://user-images.githubusercontent.com/131359837/234939960-f330e8ca-af9b-4dfc-8f28-5574b199a12a.jpg)
 
@@ -59,7 +60,8 @@ Nuestro nombre ha nacido de un increíble brainstorming en común después del p
     automatizando el trabajo de los equipos de desarrollo de software y
      de operaciones de TI.</p>
      <br>
-![DevOps1](https://user-images.githubusercontent.com/131359837/234940060-bcec20ff-f1eb-4dc5-a365-f3b95623e693.png)
+
+![DevOps1](https://user-images.githubusercontent.com/131359837/236206936-f960eb72-f7df-4584-94f1-e83b7ae8ba1e.png)
 
 <br>
 <p>DevOps describe un proceso de desarrollo de software y un cambio de cultura 
