@@ -37,6 +37,10 @@ Welcome to the -gitorrent wiki!
 <li>provider.tf: Este archivo define la configuración del proveedor de infraestructura (por ejemplo, AWS, Azure, etc.) que se utiliza.</li>
 
 <li>modules/: Este directorio contiene los módulos de Terraform utilizados para crear los recursos de infraestructura en main.tf. Cada módulo tiene su propia estructura de archivos.</li>
+
+<li> DMZ - zona de red montada entre internet y la red interna </li>
+<li> CDN - software como servicio que esta en la nube </li>
+<li> </li>
 </ul>
 
 <img width="377" alt="estructura_directorios_terraform" src="https://user-images.githubusercontent.com/131359837/236130744-aac773d7-fa94-405e-973f-ad739ccb68ef.png">
