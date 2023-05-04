@@ -111,3 +111,21 @@ Nuestro nombre ha nacido de un increíble brainstorming en común después del p
 
 <h2>Clusterizacion</h2>
 Replica la configuración de los servidor es decir una asociación de servidores 
+
+<h2>TERRAFORM</h2>
+<h3>Comandos de Terraform</h3>
+<p>Es una herramienta de codificación declarativa que permite a los desarrolladores utilizar un lenguaje de configuración denominado HCL (HashiCorp Configuration Language) para describir la nube de "estado final" deseada o la infraestructura local para ejecutar una aplicación.</p>
+<p>Comando init</p>
+<p>El comando terraform init se utiliza para inicializar una configuración de Terraform. Este es el primer comando que se debe ejecutar para cualquier configuración de Terraform nueva o existente.</p>
+
+* terraform init [options] [SOURCE] [PATH]
+<p>Opciones:</p>
+
+* -backend=true - Inicializa el backend para este entorno.
+* -backend-config=value - El valor puede ser una ruta a un archivo HCL o una cadena en el formato de ‘key = value’. Esto especifica la configuración adicional para combinar para el backend. Esto se puede especificar varias veces. Los indicadores especificados más adelante en la línea anulan los especificados anteriormente si entran en conflicto.
+* -get=true - Descargue cualquier módulo para esta configuración.
+* -input=true - Solicite información interactiva si es necesario. Si esto es falso y la entrada es init , init error.
+* -lock=true - Bloquea el archivo de estado cuando se admite el bloqueo.
+* -lock-timeout=0s - Duración de volver a intentar un bloqueo de estado.
+* -no-color - Si se especifica, la salida no contendrá ningún color.
+* -force-copy - Suprime las indicaciones sobre la copia de datos de estado. Esto es equivalente a proporcionar un “sí” a todos los mensajes de confirmación.
