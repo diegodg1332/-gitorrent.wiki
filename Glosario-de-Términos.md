@@ -16,6 +16,7 @@ Welcome to the -gitorrent wiki!
 <li>* git push --all Pushea todas las ramas</li>
 <li>* git push --set-upstream origin _<nombre> Asocia una rama local con una rama remota existente</li>
 </ul>
+
 <h3><b>Alias para que el comando log muestre las ramas por colores y mas entendible</b></h3>
 <p>git config --global alias.lg "log --graph --abbrev-commit --decorate --format=format:'%C(bold blue)%h%C(reset) - %C(bold green)(%ar)%C(reset) %C(white)%s%C(reset) %C(dim white)- %an%C(reset)%C(bold yellow)%d%C(reset)' --all" </p>
 <br>
@@ -37,3 +38,5 @@ Welcome to the -gitorrent wiki!
 
 <li>modules/: Este directorio contiene los módulos de Terraform utilizados para crear los recursos de infraestructura en main.tf. Cada módulo tiene su propia estructura de archivos.</li>
 </ul>
+
+<img width="377" alt="estructura_directorios_terraform" src="https://user-images.githubusercontent.com/131359837/236130744-aac773d7-fa94-405e-973f-ad739ccb68ef.png">
