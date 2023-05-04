@@ -104,7 +104,7 @@ Nuestro nombre ha nacido de un increíble brainstorming en común después del p
 
  
 <h2>DataSource</h2>
-<p>Conecta una servidor de aplicación con una base de datos</p>
+<p>Datasource es una fuente de datos utilizada en informática para acceder y manipular información. Puede ser cualquier tipo de origen de datos, como bases de datos, archivos, servicios web y aplicaciones, entre otros. Los datasources se utilizan en diferentes contextos en informática, como en el desarrollo de aplicaciones web, aplicaciones móviles y sistemas de inteligencia empresarial.</p>
 
 <h2>Backend</h2> 
 <p>el backend es el lado del servidor de un sistema informático que se encarga del procesamiento y almacenamiento de datos. Es un componente esencial para el funcionamiento de una amplia variedad de aplicaciones, desde sistemas de gestión de contenido y comercio electrónico hasta plataformas de redes sociales y sistemas de gestión de bases de datos.</p>
