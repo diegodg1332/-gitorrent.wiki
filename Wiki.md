@@ -109,8 +109,35 @@ Nuestro nombre ha nacido de un increíble brainstorming en común después del p
 <h2>Backend</h2> 
 <p>Es donde se ejecuta el código</p>
 
-<h2>Clusterizacion</h2>
+<h2>Clusterización</h2>
 Replica la configuración de los servidor es decir una asociación de servidores 
+<br>
+<h2>Appliance</h2>
+<p>Un appliance es un dispositivo de hardware especializado y preconfigurado para realizar una tarea o función específica, lo que lo hace fácil de instalar, configurar y usar para los usuarios.</p>
+<br>
+<h3>Ejemplos de appliance</h3>
+<ul>
+<p>
+<li>Firewall de red: Un appliance de firewall de red es un dispositivo de hardware que se utiliza para proteger una red de computadoras de amenazas externas. Los firewalls pueden filtrar el tráfico de red para bloquear el acceso no autorizado y detectar y prevenir intrusiones.</li>
+
+<li>Unidad de almacenamiento en red (NAS): Un appliance de almacenamiento en red es un dispositivo de hardware que se utiliza para almacenar y compartir archivos y datos en una red. Un NAS puede proporcionar almacenamiento centralizado para respaldos de datos, archivos multimedia y otros datos compartidos.</li>
+
+<li>Controlador de dominio de Active Directory: Un appliance de controlador de dominio de Active Directory es un dispositivo de hardware que se utiliza para gestionar y autenticar usuarios y dispositivos en una red basada en Windows.</li>
+
+<li>Servidor de correo electrónico: Un appliance de servidor de correo electrónico es un dispositivo de hardware que se utiliza para enviar y recibir correo electrónico en una red. Los servidores de correo electrónico pueden incluir funciones como filtrado de spam, autenticación y cifrado.</li>
+
+<li>Balanceador de carga: Como mencioné anteriormente, un balanceador de carga es un appliance que se utiliza para distribuir el tráfico de red entre múltiples servidores para mejorar el rendimiento y la disponibilidad de aplicaciones y servicios.</li>
+</p>
+</ul>
+
+<br>
+<h2>Diferencias entre servidor y appliance</h2>
+<p>n servidor es un equipo de computación que proporciona servicios o recursos a otras computadoras o dispositivos en una red. Estos servicios pueden incluir almacenamiento de archivos, impresión, correo electrónico, acceso a bases de datos, etc. Los servidores pueden ser configurados con diferentes sistemas operativos y software para adaptarse a las necesidades de la red.</p>
+
+<p>Un appliance es un dispositivo de hardware preconfigurado y optimizado para una tarea o función específica. Los appliances suelen ser diseñados para ser fáciles de instalar y configurar, lo que los hace ideales para usuarios que no tienen conocimientos técnicos avanzados. Algunos ejemplos de appliances incluyen dispositivos de seguridad, como firewalls y sistemas de detección de intrusiones, y dispositivos de almacenamiento, como unidades de copia de seguridad.</p>
+
+
+<br>
 
 <h2>TERRAFORM</h2>
 <h3>Comandos de Terraform</h3>
