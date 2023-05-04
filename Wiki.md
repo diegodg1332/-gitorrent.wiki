@@ -133,15 +133,10 @@ Replica la configuración de los servidor es decir una asociación de servidores
 <p>Comando output</p>
 <p>El comando terraform init se utiliza para inicializar una configuración de Terraform. Este es el primer comando que se debe ejecutar para cualquier configuración de Terraform nueva o existente.</p>
 
-* terraform init [options] [SOURCE] [PATH]
+* terraform output [options] [name]
 
 <p>Opciones:</p>
 
-* -backend=true - Inicializa el backend para este entorno.
-* -backend-config=value - El valor puede ser una ruta a un archivo HCL o una cadena en el formato de ‘key = value’. Esto especifica la configuración adicional para combinar para el backend. Esto se puede especificar varias veces. Los indicadores especificados más adelante en la línea anulan los especificados anteriormente si entran en conflicto.
-* -get=true - Descargue cualquier módulo para esta configuración.
-* -input=true - Solicite información interactiva si es necesario. Si esto es falso y la entrada es init , init error.
-* -lock=true - Bloquea el archivo de estado cuando se admite el bloqueo.
-* -lock-timeout=0s - Duración de volver a intentar un bloqueo de estado.
-* -no-color - Si se especifica, la salida no contendrá ningún color.
-* -force-copy - Suprime las indicaciones sobre la copia de datos de estado. Esto es equivalente a proporcionar un “sí” a todos los mensajes de confirmación.
+* -json - Si se especifica, las salidas se formatean como un objeto JSON, con una clave por salida. Si se especifica [name] , sólo se devolverá la salida especificada. Esto se puede canalizar en herramientas tales como jq para el procesamiento adicional.
+* -state=path - Ruta al archivo de estado. El valor predeterminado es “terraform.tfstate”. Se ignora cuando se utiliza el estado remoto .
+* -module=module_name - La ruta del módulo que ha -module=module_name salida. Por defecto es la ruta raíz. Otros módulos se pueden especificar mediante una lista separada por períodos. Ejemplo: “foo” haría referencia al módulo “foo” pero “foo.bar” haría referencia al módulo “bar” en el módulo “foo”.
