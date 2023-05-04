@@ -4,16 +4,12 @@ Nuestro nombre ha nacido de un increíble brainstorming en común después del p
 
 <h1>Wiki Técnica</h1>
 <h2>Organigrama TIC</h2>
-
 ![organigrama](https://user-images.githubusercontent.com/131359837/234939808-dc0959ad-ea64-4484-8b5c-cbd1e21b25ce.png)
 
 
 
 <h2>SaaS</h2>
 <!--insertar aqui una imagen-->
-
-
-
 <p>El software como servicio (SaaS) es un modelo de software basado en la nube que 
     ofrece aplicaciones a los usuarios finales a través de un navegador de Internet. 
     Los proveedores de SaaS alojan servicios y 
@@ -80,9 +76,8 @@ Nuestro nombre ha nacido de un increíble brainstorming en común después del p
 
 <p>La deduplicación de datos en una red SAN utiliza técnicas avanzadas para identificar y eliminar copias duplicadas de datos almacenados. Cuando se aplica la deduplicación a un conjunto de datos, se identifican las partes de los datos que son idénticas y se conserva solo una copia de esas partes. Las copias redundantes de estas partes se eliminan, lo que permite un uso más eficiente del espacio de almacenamiento y una reducción significativa en el tamaño total de los datos almacenados.</p>
 
-<p>La deduplicación de datos en una SAN puede realizarse en diferentes niveles del sistema de almacenamiento, como en el nivel del bloque, del archivo o del sistema de archivos. La deduplicación a nivel de bloque es la forma más común de deduplicación en una SAN, donde los bloques de datos se analizan y se eliminan las copias duplicadas.</p>
+<p>Puede realizarse en diferentes niveles del sistema de almacenamiento, como en el nivel del bloque, del archivo o del sistema de archivos. La deduplicación a nivel de bloque es la forma más común de deduplicación en una SAN, donde los bloques de datos se analizan y se eliminan las copias duplicadas.</p>
 
-<p>En resumen, la deduplicación de datos en una red SAN es una técnica importante para optimizar el uso del espacio de almacenamiento y reducir los costos de almacenamiento de datos en una organización.</p>
 <b>
 <h2>Red SAN (Storage Area Network)</h2>
 <p>Una red SAN (Storage Area Network) es un tipo de red de almacenamiento que se utiliza para conectar dispositivos de almacenamiento, como discos duros, cintas magnéticas y unidades de estado sólido (SSD), a servidores y estaciones de trabajo. En una red SAN, los dispositivos de almacenamiento se conectan a través de una red de alta velocidad dedicada y separada de la red de computadoras convencional.</p>
@@ -118,7 +113,7 @@ Nuestro nombre ha nacido de un increíble brainstorming en común después del p
 <p>Datasource es una fuente de datos utilizada en informática para acceder y manipular información. Puede ser cualquier tipo de origen de datos, como bases de datos, archivos, servicios web y aplicaciones, entre otros. Los datasources se utilizan en diferentes contextos en informática, como en el desarrollo de aplicaciones web, aplicaciones móviles y sistemas de inteligencia empresarial.</p>
 
 <h2>Backend</h2> 
-<p>el backend es el lado del servidor de un sistema informático que se encarga del procesamiento y almacenamiento de datos. Es un componente esencial para el funcionamiento de una amplia variedad de aplicaciones, desde sistemas de gestión de contenido y comercio electrónico hasta plataformas de redes sociales y sistemas de gestión de bases de datos.</p>
+<p>El backend es el lado del servidor de un sistema informático que se encarga del procesamiento y almacenamiento de datos. Es un componente esencial para el funcionamiento de una amplia variedad de aplicaciones, desde sistemas de gestión de contenido y comercio electrónico hasta plataformas de redes sociales y sistemas de gestión de bases de datos.</p>
 <ol>
 <li>Sistemas de gestión de contenidos (CMS): Los sistemas de gestión de contenidos como WordPress, Drupal y Joomla tienen un backend complejo que maneja el almacenamiento, la organización y el acceso a los contenidos del sitio web.</li>
 <li>Aplicaciones móviles: Las aplicaciones móviles tienen un backend que se encarga de manejar los datos, autenticación y notificaciones que se envían a los usuarios.</li>
