@@ -18,9 +18,9 @@ Welcome to the -gitorrent wiki!
 </ul>
 <h3><b>Alias para que el comando log muestre las ramas por colores y mas entendible</b></h3>
 <p>git config --global alias.lg "log --graph --abbrev-commit --decorate --format=format:'%C(bold blue)%h%C(reset) - %C(bold green)(%ar)%C(reset) %C(white)%s%C(reset) %C(dim white)- %an%C(reset)%C(bold yellow)%d%C(reset)' --all" </p>
-<br<
+<br>
 <h1>ESTRUCTURA DE DIRECTORIOS TERRAFORM</h1>
-<b>
+<br>
 <ul>
 <li>.terraform: Este directorio contiene los archivos de estado local de Terraform y se crea automáticamente cuando se ejecuta terraform init.</li>
 
