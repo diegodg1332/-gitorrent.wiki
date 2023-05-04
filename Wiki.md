@@ -101,3 +101,13 @@ Nuestro nombre ha nacido de un increíble brainstorming en común después del p
 <p>La fibra óptica oscura también puede ser utilizada por los proveedores de servicios de telecomunicaciones para ofrecer servicios de alquiler de capacidad de fibra óptica a otras empresas que deseen utilizar la red para sus propios fines.</p>
 <br>
 <br>
+
+ 
+<h2>DataSource</h2>
+<p>Conecta una servidor de aplicación con una base de datos</p>
+
+<h2>Backend</h2> 
+<p>Es donde se ejecuta el código</p>
+
+<h2>Clusterizacion</h2>
+Replica la configuración de los servidor es decir una asociación de servidores 
