@@ -45,7 +45,17 @@ Nuestro nombre ha nacido de un increíble brainstorming en común después del p
     Igual que el mismo código fuente siempre genera el
      mismo binario, un modelo de IaC genera el mismo entorno cada 
      vez que se implementa.</p>
-     <!--insertar imagen aqui-->
+<p>Aquí hay algunos ejemplos de infraestructura como código:</p>
+>ul>
+<li>Herramientas de automatización de infraestructura como código, como Ansible, Chef y Puppet. Estas herramientas utilizan lenguajes de programación específicos para definir la infraestructura y automatizar su configuración y gestión.</li>
+
+<li>Orquestadores de contenedores, como Kubernetes, que utilizan código para describir y gestionar la infraestructura de contenedores.</li>
+
+<li>Plantillas de infraestructura, como <a  href="#terraform">Terraform</a>, que utilizan código para definir y desplegar infraestructuras de nube, como máquinas virtuales, redes y almacenamiento.</li>
+
+<li>Scripts de configuración y gestión de servidores, como scripts de shell y Python, que se utilizan para automatizar la configuración y gestión de servidores y aplicaciones.</li>
+</p>
+</ul>     
 
    
 <div id="DevOps"><h2>DevOps</h2></div>
@@ -166,7 +176,7 @@ Nuestro nombre ha nacido de un increíble brainstorming en común después del p
 
 <br>
 
-<h2>TERRAFORM</h2>
+<div id="terraform"><h2>TERRAFORM</h2></div>
 <h3>Comandos de Terraform</h3>
 <p>Es una herramienta de codificación declarativa que permite a los desarrolladores utilizar un lenguaje de configuración denominado HCL (HashiCorp Configuration Language) para describir la nube de "estado final" deseada o la infraestructura local para ejecutar una aplicación.</p>
 <p>Comando init</p>
