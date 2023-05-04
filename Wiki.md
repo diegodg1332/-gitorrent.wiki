@@ -107,10 +107,31 @@ Nuestro nombre ha nacido de un increíble brainstorming en común después del p
 <p>Conecta una servidor de aplicación con una base de datos</p>
 
 <h2>Backend</h2> 
-<p>Es donde se ejecuta el código</p>
+<p>el backend es el lado del servidor de un sistema informático que se encarga del procesamiento y almacenamiento de datos. Es un componente esencial para el funcionamiento de una amplia variedad de aplicaciones, desde sistemas de gestión de contenido y comercio electrónico hasta plataformas de redes sociales y sistemas de gestión de bases de datos.</p>
+<ol>
+<li>Sistemas de gestión de contenidos (CMS): Los sistemas de gestión de contenidos como WordPress, Drupal y Joomla tienen un backend complejo que maneja el almacenamiento, la organización y el acceso a los contenidos del sitio web.</li>
+<li>Aplicaciones móviles: Las aplicaciones móviles tienen un backend que se encarga de manejar los datos, autenticación y notificaciones que se envían a los usuarios.</li>
+<li>Aplicaciones de comercio electrónico: Las aplicaciones de comercio electrónico tienen un backend que se encarga del procesamiento de pagos, el manejo de pedidos y la gestión de inventarios.</li>
+<li>Sistemas de gestión de bases de datos: Los sistemas de gestión de bases de datos, como MySQL y Oracle, tienen un backend que maneja la lectura y escritura de datos, y la autenticación y autorización de usuarios.</li>
+<li>Plataformas de redes sociales: Las plataformas de redes sociales, como Facebook, Twitter y LinkedIn, tienen un backend que se encarga de la gestión de usuarios, la interacción de la plataforma y el almacenamiento de datos.</li>
+</ol>
+
+<br>
+<br>
 
 <h2>Clusterización</h2>
-Replica la configuración de los servidor es decir una asociación de servidores 
+<p>Se refiere al proceso de agrupar conjuntos de datos basados en sus características comunes utilizando algoritmos de aprendizaje automático. A continuación, se presentan algunos ejemplos de clusterización en informática:</p>
+<ol>
+<li>Clasificación de correos electrónicos: La clusterización se puede utilizar para clasificar correos electrónicos en diferentes categorías, como correo no deseado, correo electrónico de trabajo y correo electrónico personal. Esto se logra mediante la identificación de patrones en los datos de los correos electrónicos, como palabras clave y remitentes comunes.</li>
+
+<li>Segmentación de clientes: La clusterización se puede utilizar para segmentar a los clientes en grupos con características comunes, como edad, género y hábitos de compra. Esto permite a las empresas adaptar sus estrategias de marketing y publicidad a cada grupo específico de clientes.</li>
+
+<li>Agrupación de datos de sensores: La clusterización se puede utilizar para agrupar datos de sensores similares en una red de sensores, como en aplicaciones de monitoreo de la salud y en la industria del Internet de las cosas (IoT). Esto permite una mejor comprensión de los patrones y tendencias de los datos de los sensores.</li>
+
+<li>Detección de fraude: La clusterización se puede utilizar para detectar fraudes mediante la identificación de patrones en los datos financieros, como transacciones sospechosas y anomalías en los gastos.</li>
+
+<li>Análisis de redes sociales: La clusterización se puede utilizar para agrupar usuarios de redes sociales según sus intereses y comportamientos en línea. Esto permite una mejor comprensión de la audiencia y permite a los vendedores y publicistas personalizar su contenido y publicidad para llegar a la audiencia relevante. </li>
+</ol>
 <br>
 <h2>Appliance</h2>
 <p>Un appliance es un dispositivo de hardware especializado y preconfigurado para realizar una tarea o función específica, lo que lo hace fácil de instalar, configurar y usar para los usuarios.</p>
