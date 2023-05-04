@@ -159,7 +159,8 @@ Nuestro nombre ha nacido de un increíble brainstorming en común después del p
 <p>Un appliance es un dispositivo de hardware preconfigurado y optimizado para una tarea o función específica. Los appliances suelen ser diseñados para ser fáciles de instalar y configurar, lo que los hace ideales para usuarios que no tienen conocimientos técnicos avanzados. Algunos ejemplos de appliances incluyen dispositivos de seguridad, como firewalls y sistemas de detección de intrusiones, y dispositivos de almacenamiento, como unidades de copia de seguridad.</p>
 <br>
 <div id="coveo"><h2>Coveo</h2></div>
-![Coveo-logo-](https://user-images.githubusercontent.com/131359837/236204157-ba2a7579-32af-4b9a-8640-b1679c3bca1f.png)
+![Coveo-logo-OGIMAGE-reskin](https://user-images.githubusercontent.com/131359837/236204332-16128810-36fd-49a8-91e2-81a8b2f521b1.png)
+
 
 <p>Coveo es una plataforma de búsqueda empresarial que utiliza inteligencia artificial y aprendizaje automático para proporcionar resultados de búsqueda relevantes y personalizados. La plataforma se integra con diferentes fuentes de datos empresariales y ofrece soluciones de búsqueda para diferentes casos de uso, como búsqueda en el sitio web, búsqueda de atención al cliente, búsqueda de contenido empresarial y búsqueda de conocimiento empresarial.</p>
 
