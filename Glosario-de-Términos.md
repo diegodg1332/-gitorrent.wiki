@@ -1,20 +1,20 @@
 Welcome to the -gitorrent wiki!
 <h1>Comandos básicos de Git:</h1>
 <ul>
-<li> <p>git add .</p> hace seguimiento a todos los archivos del directorio.</li>
-<li> <p>git push</p>  Mandar archivos de local a GitHub</li>
-<li> <p>git pull</p> Mandar archivos de GitHub a local</li>
-<li><p> git log</p> Ver los logs</li> 
-<li><p> git status</p> observar el estado</li>
-<li><p> git --help</p>(AYUDA)</li>
-<li> <p>git init</p> Iniciar un repositorio</li>
-<li><p> git branch</p> mirar las ramas que tienes creadas</li>
-<li><p> git branch -m</p> Cambias el nombre a una rama</li>
-<li><p> git commit -m</p> "Nombre del commit" </li>
-<li><p> git commit --amend -m "Nombre del commit"</p> Si te equivocas y escribes mal el mensaje puedes usar(en el ultimo commit hecho)</li>
-<li><p> git checkout <Nombre de la rama> </p> moverse entre ramas</li>
-<li><p> git push --all </p> Pushea todas las ramas</li>
-<li><p> git push --set-upstream origin _<nombre> </p> Asocia una rama local con una rama remota existente</li>
+<li> <b>git add .</b> hace seguimiento a todos los archivos del directorio.</li>
+<li> <b>git push</b>  Mandar archivos de local a GitHub</li>
+<li> <b>git pull</b> Mandar archivos de GitHub a local</li>
+<li><b> git log</b> Ver los logs</li> 
+<li><b> git status</b> observar el estado</li>
+<li><b> git --help</b>(AYUDA)</li>
+<li> <b>git init</b> Iniciar un repositorio</li>
+<li><b> git branch</b> mirar las ramas que tienes creadas</li>
+<li><b> git branch -m</b> Cambias el nombre a una rama</li>
+<li><b> git commit -m</b> "Nombre del commit" </li>
+<li><b> git commit --amend -m "Nombre del commit"</b> Si te equivocas y escribes mal el mensaje puedes usar(en el ultimo commit hecho)</li>
+<li><b> git checkout <Nombre de la rama> </b> moverse entre ramas</li>
+<li><b> git push --all </b> Pushea todas las ramas</li>
+<li><b> git push --set-upstream origin _<nombre> </b> Asocia una rama local con una rama remota existente</li>
 </ul>
 
 <h3><b>Alias para que el comando log muestre las ramas por colores y mas entendible</b></h3>
