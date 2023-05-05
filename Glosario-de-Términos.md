@@ -1,20 +1,20 @@
 Welcome to the -gitorrent wiki!
 <h1>Comandos básicos de Git:</h1>
 <ul>
-<li>** git add .** hace seguimiento a todos los archivos del directorio.</li>
-<li>** git push ** Mandar archivos de local a GitHub</li>
-<li>   **git pull** Mandar archivos de GitHub a local</li>
-<li> **git log** Ver los logs</li> 
-<li> **git status** observar el estado</li>
-<li> **git --help **(AYUDA)</li>
-<li> **git init** Iniciar un repositorio</li>
-<li> **git branch** mirar las ramas que tienes creadas</li>
-<li> **git branch -m** Cambias el nombre a una rama</li>
-<li> **git commit -m** "Nombre del commit" </li>
-<li>** git commit --amend -m** "Nombre del commit": Si te equivocas y escribes mal el mensaje puedes usar(en el ultimo comit hecho)</li>
-<li> **git checkout <Nombre de la rama>** moverse entre ramas</li>
-<li> **git push --all** Pushea todas las ramas</li>
-<li> **git push --set-upstream origin _<nombre> **Asocia una rama local con una rama remota existente</li>
+<li> <p>git add .</p> hace seguimiento a todos los archivos del directorio.</li>
+<li> <p>git push</p>  Mandar archivos de local a GitHub</li>
+<li> <p>git pull</p> Mandar archivos de GitHub a local</li>
+<li><p> git log</p> Ver los logs</li> 
+<li><p> git status</p> observar el estado</li>
+<li><p> git --help</p>(AYUDA)</li>
+<li> <p>git init</p> Iniciar un repositorio</li>
+<li><p> git branch</p> mirar las ramas que tienes creadas</li>
+<li><p> git branch -m</p> Cambias el nombre a una rama</li>
+<li><p> git commit -m</p> "Nombre del commit" </li>
+<li><p> git commit --amend -m "Nombre del commit"</p> Si te equivocas y escribes mal el mensaje puedes usar(en el ultimo commit hecho)</li>
+<li><p> git checkout <Nombre de la rama> </p> moverse entre ramas</li>
+<li><p> git push --all </p> Pushea todas las ramas</li>
+<li><p> git push --set-upstream origin _<nombre> </p> Asocia una rama local con una rama remota existente</li>
 </ul>
 
 <h3><b>Alias para que el comando log muestre las ramas por colores y mas entendible</b></h3>
