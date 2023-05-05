@@ -1,4 +1,4 @@
-<h1>Wiki del Grupo</h1>
+____<h1>Wiki del Grupo</h1>
 <h2>Creación de el nombre de grupo</h2> 
 Nuestro nombre ha nacido de un increíble brainstorming en común después del primer café. Combinamos el nombre de  Git, el progrma creado por Linus Torvalds y torrent, nuestra forma favorita de compartir archivos. Todos odiamos git (por el momento) y todos amamos usar torrents ;)
 
@@ -176,7 +176,7 @@ Nuestro nombre ha nacido de un increíble brainstorming en común después del p
 <div id="terraform"><h2>TERRAFORM</h2></div>
 <h3>Comandos de Terraform</h3>
 <p>Es una herramienta de codificación declarativa que permite a los desarrolladores utilizar un lenguaje de configuración denominado HCL (HashiCorp Configuration Language) para describir la nube de "estado final" deseada o la infraestructura local para ejecutar una aplicación.</p>
-<p>Comando init</p>
+<p>_Comando init_</p>
 <p>El comando terraform init se utiliza para inicializar una configuración de Terraform. Este es el primer comando que se debe ejecutar para cualquier configuración de Terraform nueva o existente.</p>
 
 * terraform init [options] [SOURCE] [PATH]
@@ -191,7 +191,7 @@ Nuestro nombre ha nacido de un increíble brainstorming en común después del p
 * -no-color - Si se especifica, la salida no contendrá ningún color.
 * -force-copy - Suprime las indicaciones sobre la copia de datos de estado. Esto es equivalente a proporcionar un “sí” a todos los mensajes de confirmación.
 
-<p>Comando output</p>
+<p>_Comando output_</p>
 <p>El comando terraform init se utiliza para inicializar una configuración de Terraform. Este es el primer comando que se debe ejecutar para cualquier configuración de Terraform nueva o existente.</p>
 
 * terraform output [options] [name]
@@ -202,7 +202,7 @@ Nuestro nombre ha nacido de un increíble brainstorming en común después del p
 * -state=path - Ruta al archivo de estado. El valor predeterminado es “terraform.tfstate”. Se ignora cuando se utiliza el estado remoto .
 * -module=module_name - La ruta del módulo que ha -module=module_name salida. Por defecto es la ruta raíz. Otros módulos se pueden especificar mediante una lista separada por períodos. Ejemplo: “foo” haría referencia al módulo “foo” pero “foo.bar” haría referencia al módulo “bar” en el módulo “foo”.
 
-<p>Comando show</p>
+<p>_Comando show_</p>
 <p>El comando terraform show se utiliza para proporcionar una salida legible para humanos desde un archivo de estado o de plan.</p>
 
 * terraform show [options] [path]
