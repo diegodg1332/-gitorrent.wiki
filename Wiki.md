@@ -42,8 +42,8 @@ Nuestro nombre ha nacido de un increíble brainstorming en común después del p
     Igual que el mismo código fuente siempre genera el
      mismo binario, un modelo de IaC genera el mismo entorno cada 
      vez que se implementa.</p>
-<p>Algunos <h3>ejemplos de infraestructura como código:<h3/></p>
->ul>
+<p><h3>Ejemplos de infraestructura como código</h3></p>
+<ul>
 <li>Herramientas de automatización de infraestructura como código, como Ansible, Chef y Puppet. Estas herramientas utilizan lenguajes de programación específicos para definir la infraestructura y automatizar su configuración y gestión.</li>
 
 <li>Orquestadores de contenedores, como Kubernetes, que utilizan código para describir y gestionar la infraestructura de contenedores.</li>
