@@ -1,5 +1,5 @@
 
-<h2>Organigrama TIC</h2>
+<h1>Organigrama TIC</h1>
 
 
 ![organigrama](https://user-images.githubusercontent.com/131359837/236206871-88e6495f-72ed-4910-abfd-5196aa7c4367.png)
@@ -14,14 +14,14 @@
 <br>
 <br>
 
-<h2>SaaS</h2>
+<h1>SaaS</h1>
 <!--insertar aqui una imagen-->
 <p>El software como servicio (SaaS) es un modelo de software basado en la nube que 
     ofrece aplicaciones a los usuarios finales a través de un navegador de Internet. 
     Los proveedores de SaaS alojan servicios y 
     aplicaciones para que los clientes puedan acceder a ellos bajo demanda.</p>
 <p>Un ejemplo de SaaS es  <a  href="#coveo">COVEO</a></p>
-<h2>PaaS</h2>
+<h1>PaaS</h1>
 
 
 ![paas](https://user-images.githubusercontent.com/131359837/234939960-f330e8ca-af9b-4dfc-8f28-5574b199a12a.jpg)
@@ -107,7 +107,7 @@
 
 
 
-<h2>Deduplicación de datos</h2>
+<h1>Deduplicación de datos</h1>
 
 <p>La deduplicación de datos en una red SAN (Storage Area Network) es un proceso mediante el cual se eliminan copias redundantes de datos almacenados en el sistema de almacenamiento, lo que resulta en una reducción significativa del espacio de almacenamiento necesario para almacenar los datos.</p>
 
@@ -118,7 +118,7 @@
 <p>Puede realizarse en diferentes niveles del sistema de almacenamiento, como en el nivel del bloque, del archivo o del sistema de archivos. La deduplicación a nivel de bloque es la forma más común de deduplicación en una SAN, donde los bloques de datos se analizan y se eliminan las copias duplicadas.</p>
 
 <b>
-<h2>Red SAN (Storage Area Network)</h2>
+<h1>Red SAN (Storage Area Network)</h1>
 <p>Una red SAN (Storage Area Network) es un tipo de red de almacenamiento que se utiliza para conectar dispositivos de almacenamiento, como discos duros, cintas magnéticas y unidades de estado sólido (SSD), a servidores y estaciones de trabajo. En una red SAN, los dispositivos de almacenamiento se conectan a través de una red de alta velocidad dedicada y separada de la red de computadoras convencional.</p>
 
 <p><h3>La arquitectura de una red SAN</h3> se compone de los siguientes elementos:</p>
@@ -138,7 +138,7 @@
 ![San](https://user-images.githubusercontent.com/131359837/235902738-b835a801-250b-4c27-80eb-b650c40fc4bd.png)
 
 <b>
-<h2>Fibra Óptica Oscura</h2>
+<h1>Fibra Óptica Oscura</h1>
 <p>La fibra óptica oscura se utiliza como una medida de respaldo o contingencia para garantizar la disponibilidad de la red en caso de que se produzcan fallas o interrupciones en otras partes de la red. </p>
 
 <p>Por ejemplo, si un enlace de fibra óptica activo falla en una red, los datos pueden ser redirigidos a través de la fibra óptica oscura para garantizar que la comunicación continúe sin interrupción. Además, la fibra óptica oscura también puede proporcionar una ruta alternativa para la transmisión de datos en caso de congestión o saturación de la red.</p>
@@ -148,10 +148,10 @@
 <br>
 
  
-<h2>DataSource</h2>
+<h1>DataSource</h1>
 <p>Datasource es una fuente de datos utilizada en informática para acceder y manipular información. Puede ser cualquier tipo de origen de datos, como bases de datos, archivos, servicios web y aplicaciones, entre otros. Los datasources se utilizan en diferentes contextos en informática, como en el desarrollo de aplicaciones web, aplicaciones móviles y sistemas de inteligencia empresarial.</p>
 
-<h2>Backend</h2> 
+<h1>Backend</h1> 
 <p>El backend es el lado del servidor de un sistema informático que se encarga del procesamiento y almacenamiento de datos. Es un componente esencial para el funcionamiento de una amplia variedad de aplicaciones, desde sistemas de gestión de contenido y comercio electrónico hasta plataformas de redes sociales y sistemas de gestión de bases de datos.</p>
 <ol>
 <li>Sistemas de gestión de contenidos (CMS): Los sistemas de gestión de contenidos como WordPress, Drupal y Joomla tienen un backend complejo que maneja el almacenamiento, la organización y el acceso a los contenidos del sitio web.</li>
@@ -164,7 +164,7 @@
 <br>
 <br>
 
-<h2>Clusterización</h2>
+<h1>Clusterización</h1>
 <p>Se refiere al proceso de agrupar conjuntos de datos basados en sus características comunes utilizando algoritmos de aprendizaje automático. A continuación, se presentan algunos ejemplos de clusterización en informática:</p>
 <ol>
 <li>Clasificación de correos electrónicos: La clusterización se puede utilizar para clasificar correos electrónicos en diferentes categorías, como correo no deseado, correo electrónico de trabajo y correo electrónico personal. Esto se logra mediante la identificación de patrones en los datos de los correos electrónicos, como palabras clave y remitentes comunes.</li>
@@ -178,7 +178,7 @@
 <li>Análisis de redes sociales: La clusterización se puede utilizar para agrupar usuarios de redes sociales según sus intereses y comportamientos en línea. Esto permite una mejor comprensión de la audiencia y permite a los vendedores y publicistas personalizar su contenido y publicidad para llegar a la audiencia relevante. </li>
 </ol>
 <br>
-<h2>Appliance</h2>
+<h1>Appliance</h1>
 <p>Un appliance es un dispositivo de hardware especializado y preconfigurado para realizar una tarea o función específica, lo que lo hace fácil de instalar, configurar y usar para los usuarios.</p>
 <br>
 <h3>Ejemplos de appliance</h3>
@@ -202,7 +202,7 @@
 
 <p>Un appliance es un dispositivo de hardware preconfigurado y optimizado para una tarea o función específica. Los appliances suelen ser diseñados para ser fáciles de instalar y configurar, lo que los hace ideales para usuarios que no tienen conocimientos técnicos avanzados. Algunos ejemplos de appliances incluyen dispositivos de seguridad, como firewalls y sistemas de detección de intrusiones, y dispositivos de almacenamiento, como unidades de copia de seguridad.</p>
 <br>
-<div id="coveo"><h2>Coveo</h2></div>
+<div id="coveo"><h1>Coveo</h1></div>
 ![Coveo-logo-OGIMAGE-reskin](https://user-images.githubusercontent.com/131359837/236767336-ce79eaca-7e49-4ea7-8d98-397563d3d5c4.png)
 
 
@@ -210,7 +210,7 @@
 
 <br>
 <br>
-<h2>RPO y RTO</h2>
+<h1>RPO y RTO</h1>
 <p>RPO significa "Recovery Point Objective" u objetivo de punto de recuperación. Se refiere al período de tiempo máximo en el que se pueden perder los datos sin que esto afecte significativamente a la operación normal del sistema. En otras palabras, es el punto en el tiempo hacia el cual una organización puede recuperar sus datos después de un desastre.</p>
 
 <p>RTO significa "Recovery Time Objective" u objetivo de tiempo de recuperación. Se refiere al período de tiempo en el que se espera que un sistema o servicio vuelva a estar disponible después de un desastre o interrupción. En otras palabras, es el tiempo máximo que se puede permitir que el sistema esté inactivo antes de que se produzcan consecuencias graves para el negocio.</p>
@@ -218,7 +218,7 @@
 <p>Ambos términos son críticos para la planificación de la continuidad del negocio y la recuperación de desastres, y es importante que una organización establezca objetivos claros de RPO y RTO para garantizar una recuperación efectiva en caso de interrupciones del sistema.</p>
 
 
-<h2>Red de NAT (Red de Nateo)</h2>
+<h1>Red de NAT (Red de Nateo)</h1>
 <p>La Red de NAT (Network Address Translation) es una tecnología que se utiliza para permitir que dispositivos en una red privada accedan a Internet utilizando una dirección IP pública compartida. La NAT actúa como intermediario entre los dispositivos en la red privada y la red pública de Internet, traduciendo las direcciones IP privadas de los dispositivos en direcciones IP públicas para que puedan comunicarse con servidores y dispositivos en Internet.</p>
 
 <p>La NAT se utiliza comúnmente en hogares y pequeñas empresas, donde un número limitado de direcciones IP públicas está disponible, y se necesitan más direcciones para permitir que varios dispositivos se conecten a Internet. También se utiliza en redes corporativas para mantener la seguridad de la red interna y para permitir que los empleados accedan a Internet de forma segura desde dispositivos personales, como teléfonos móviles o tabletas.</p>
