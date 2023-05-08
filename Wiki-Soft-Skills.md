@@ -29,4 +29,5 @@
 <li>Resolución de problemas: Los líderes a menudo son más innovadores y creativos en la resolución de problemas, mientras que los jefes pueden ser más prácticos y enfocados en soluciones a corto plazo.</li>
 <li>Desarrollo de habilidades: Los líderes tienen una mayor tendencia a desarrollar las habilidades de su equipo y a fomentar un ambiente de aprendizaje y crecimiento. Los jefes pueden centrarse más en la productividad y el rendimiento.</li>
 </ol>
+<img width="287" alt="caracterisitcas_liderazgo" src="https://user-images.githubusercontent.com/131359837/236805774-2fc5ab08-df92-4958-97bf-7f6ae60d9824.png">
 
