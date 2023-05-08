@@ -4,6 +4,15 @@
 
 ![organigrama](https://user-images.githubusercontent.com/131359837/236206871-88e6495f-72ed-4910-abfd-5196aa7c4367.png)
 
+<h1>SAP</h1>
+![SAP](https://user-images.githubusercontent.com/131359837/236815351-86f39ab2-cb02-4fae-bcb1-123fae492dab.jpg)
+
+<p>SAP es una empresa de software que ofrece soluciones empresariales para una amplia variedad de sectores, como la industria manufacturera, la banca, el comercio minorista y muchos otros. Sus soluciones permiten a las empresas gestionar sus operaciones de manera más eficiente y efectiva, ayudándolas a tomar decisiones basadas en datos y a optimizar sus procesos de negocio.</p>
+<p>En el contexto de las TIC (Tecnologías de la Información y la Comunicación), SAP es una de las principales soluciones de software de gestión empresarial que se utilizan en todo el mundo. Las empresas utilizan SAP para gestionar una amplia variedad de funciones empresariales, como finanzas, logística, recursos humanos, producción, ventas y más.</p>
+<p>Con la ayuda de las soluciones de SAP, las empresas pueden integrar sus procesos empresariales y tener una visión más completa de sus operaciones. Además, SAP ofrece herramientas de análisis y visualización de datos que pueden ayudar a las empresas a identificar oportunidades de mejora y a tomar decisiones informadas.</p>
+
+<br>
+<br>
 
 <h2>SaaS</h2>
 <!--insertar aqui una imagen-->
@@ -51,7 +60,7 @@
 </ul>     
 
    
-<div id="DevOps"><h2>DevOps</h2></div>
+<div id="DevOps"><h1>DevOps</h1></div>
 <p>DevOps acelera la entrega de software de alta calidad combinando y 
     automatizando el trabajo de los equipos de desarrollo de software y
      de operaciones de TI.</p>
@@ -224,7 +233,7 @@
 
 
 
-<div id="terraform"><h2>TERRAFORM</h2></div>
+<div id="terraform"><h1>Terraform</h1></div>
 <h3>Comandos de Terraform</h3>
 <p>Es una herramienta de codificación declarativa que permite a los desarrolladores utilizar un lenguaje de configuración denominado HCL (HashiCorp Configuration Language) para describir la nube de "estado final" deseada o la infraestructura local para ejecutar una aplicación.</p>
 <p>_Comando init_</p>
