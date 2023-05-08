@@ -65,7 +65,39 @@
     mediante la automatización y la integración de las tareas de los equipos de 
     desarrollo y operaciones de TI,
      dos grupos que tradicionalmente operan por separado o en silos.</p>
- <br>
+<br>
+
+
+![Devops](https://user-images.githubusercontent.com/131359837/236808431-0b954f52-017c-49c0-8eb1-325c17c5a4be.svg)
+
+<br>
+
+
+<h3>Los 4 pilares de la cultura DevOps</h3>
+<ol>
+<li>Colaboración: Este pilar se centra en la importancia de fomentar la colaboración y la comunicación efectiva entre los equipos de desarrollo, operaciones y cualquier otro equipo involucrado en el ciclo de vida del software. Se busca eliminar los silos entre los diferentes departamentos y trabajar juntos para lograr objetivos comunes.</li>
+<li>Automatización: La automatización se enfoca en la utilización de herramientas y procesos automatizados para reducir los errores y acelerar los tiempos de entrega. La automatización puede incluir pruebas de software, integración continua, implementación continua, configuración de infraestructura y más.</li>
+<li>Medición: Este pilar se centra en la importancia de medir y monitorear continuamente el rendimiento del software y el proceso de entrega. Al establecer métricas, se pueden identificar problemas y oportunidades de mejora para garantizar un mejor rendimiento y satisfacción del usuario</li>
+<li>Mejora continua: Este pilar se centra en la importancia de fomentar la mejora continua en todos los aspectos de la entrega de software. A través de una cultura de aprendizaje y experimentación, los equipos de DevOps pueden identificar y abordar problemas y oportunidades de mejora para ofrecer un software de mayor calidad y satisfacer mejor las necesidades del usuario</li>
+</ol>
+<h3>Ejemplos de tecnologías de DevOps en las diferentes fases</h3>
+<ul>
+<li>Planeamiento: Azure Boards, GitHub, Atlassian Jira y Trello</li>
+<li>Integración continua: Azure Repos, GitHub Repos, Atlassian Bitbucket, SonarQube, Selenium, Selenium, OWASP ZA, NuGet y npm</li>
+<li>Entrega continua: Azure Pipelines, Acciones de GitHub, Bicep, Terraform, Jenkins, Atlassian Bamboo, RedHat Ansible, Chef y Puppet</li>
+<li>Operaciones: Azure Monitor, Azure Automation, Microsoft Power BI, Grafana y Splunk</li>
+<li>Colaboración y comentarios: Wikis de Azure DevOps, Wikis de GitHub, discusiones de GitHub, Microsoft Teams, Slack, Confluence y Stack Overflow</li>
+</ul>
+
+
+
+<br>
+<br>
+
+
+
+
+
 <h2>Deduplicación de datos</h2>
 
 <p>La deduplicación de datos en una red SAN (Storage Area Network) es un proceso mediante el cual se eliminan copias redundantes de datos almacenados en el sistema de almacenamiento, lo que resulta en una reducción significativa del espacio de almacenamiento necesario para almacenar los datos.</p>
