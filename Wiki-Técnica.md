@@ -39,7 +39,7 @@
     en la nube que ofrece recursos de infraestructura bajo demanda, como computación, 
     almacenamiento, redes y virtualización, a empresas y particulares a través de la nube.</p>
 <br>   
- <h2>IaC (Infrastructura como código)</h2>
+ <h2 id="iac">IaC (Infrastructura como código)</h2>
    <p>La infraestructura como código (IaC) usa la metodología de <a  href="#DevOps"> DevOps</a> y el control de versiones con un modelo 
     descriptivo para definir e implementar la 
     infraestructura, como redes, máquinas virtuales, 
@@ -234,6 +234,16 @@
 
 
 <div id="terraform"><h1>Terraform</h1></div>
+<p>Terraform es una herramienta de código abierto para la gestión de la<a href="#iac"> infraestructura como código (IaC)</a>. Con Terraform, los equipos de operaciones pueden definir, gestionar y automatizar la infraestructura de sus aplicaciones y servicios de manera programática. Terraform permite a los usuarios definir su infraestructura como código y luego desplegarla de manera consistente y repetible, reduciendo los errores y mejorando la eficiencia.
+</p>
+
+<p>Terraform es compatible con varios proveedores de nube y tecnologías de infraestructura, lo que permite a los equipos de operaciones utilizar una sola herramienta para gestionar su infraestructura en varios entornos y proveedores de nube. Terraform también ofrece un conjunto de comandos intuitivos para administrar la infraestructura, como crear, modificar y eliminar recursos de infraestructura. Además, Terraform tiene una sintaxis clara y fácil de leer, lo que facilita su uso incluso para aquellos que no tienen una gran experiencia en programación.
+</p>
+
+<p>
+  Con Terraform, los equipos de operaciones pueden automatizar la creación y actualización de infraestructuras complejas y repetitivas. Esto les permite dedicar más tiempo a tareas de mayor valor, como la innovación y el desarrollo de nuevas características para sus aplicaciones y servicios.
+</p>
+
 <h3>Comandos de Terraform</h3>
 <p>Es una herramienta de codificación declarativa que permite a los desarrolladores utilizar un lenguaje de configuración denominado HCL (HashiCorp Configuration Language) para describir la nube de "estado final" deseada o la infraestructura local para ejecutar una aplicación.</p>
 <p>_Comando init_</p>
