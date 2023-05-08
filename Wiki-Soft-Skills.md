@@ -1,0 +1,32 @@
+# Soft Skills
+
+<p>Soft skills son un conjunto de habilidades y características personales que permiten a una persona interactuar eficazmente con los demás, trabajar bien en equipo, comunicarse de manera efectiva, resolver problemas y adaptarse a los cambios en el entorno laboral y social. Estas habilidades no están directamente relacionadas con conocimientos técnicos o habilidades específicas de una profesión, sino que se refieren a la forma en que una persona se relaciona y comunica con otros, su capacidad para aprender y adaptarse, y su actitud en el trabajo y en la vida en general.</p>
+
+<p>Las soft skills pueden incluir habilidades como la empatía, la comunicación efectiva, la gestión del tiempo, la resolución de conflictos, la toma de decisiones, la creatividad, la adaptabilidad, la inteligencia emocional y la capacidad de trabajar en equipo. Estas habilidades son cada vez más valoradas por los empleadores en el mercado laboral actual, ya que se considera que son esenciales para el éxito profesional y para la construcción de relaciones positivas en el lugar de trabajo.</p>
+<br>
+<br>
+## Como dar un buen Feedback
+<p>Dar un buen feedback es una habilidad importante para cualquier persona que trabaje en equipo y quiera ayudar a otros a mejorar en su trabajo. Aquí te presento algunos consejos para dar un buen feedback</p>
+
+<ol>
+<p>
+<li>Sé específico: Al dar feedback, asegúrate de ser específico sobre lo que quieres comentar. En lugar de decir "hizo un buen trabajo", trata de señalar las cosas específicas que fueron bien.</li>
+<li>Sé constructivo: En lugar de criticar, trata de dar sugerencias constructivas para mejorar. En lugar de decir "esto está mal", di "esto podría mejorarse de esta manera".</li>
+<li>Sé oportuno: Da el feedback en el momento adecuado, preferiblemente poco después de que se haya producido el comportamiento o trabajo que deseas comentar.</li>
+<li>Sé objetivo: Trata de ser objetivo y evitar comentarios emocionales. Utiliza datos y hechos para respaldar tus comentarios.</li>
+<li>Sé honesto: Asegúrate de ser honesto y transparente al dar feedback. Si tienes algún problema o preocupación, comunícalo de manera clara y respetuosa.</li>
+<li>Sé respetuoso: Trata de dar feedback de manera respetuosa y constructiva, evita cualquier crítica personal o comentario ofensivo.</li>
+<li>Sé claro: Asegúrate de que el receptor entienda claramente lo que estás diciendo y que esté dispuesto a escuchar y trabajar en las áreas que necesita mejorar.</li>
+</p>
+</ol>
+<br>
+<br>
+## Diferencias entre jefe y lider
+<ol>
+<li>Enfoque en las personas: Un líder se enfoca en las personas y en sus necesidades, mientras que un jefe se enfoca más en las tareas y los resultados.</li>
+<li>Empatía: Los líderes tienen una mayor capacidad de empatía, lo que les permite entender y responder a las necesidades de su equipo. Los jefes pueden carecer de esta habilidad y tomar decisiones más basadas en la lógica y el razonamiento.</li>
+<li>Comunicación efectiva: Los líderes son expertos en la comunicación efectiva y pueden inspirar a su equipo a través de su comunicación clara y persuasiva. Los jefes pueden comunicarse de manera menos efectiva y enfocarse más en las instrucciones y la delegación.</li>
+<li>Resolución de problemas: Los líderes a menudo son más innovadores y creativos en la resolución de problemas, mientras que los jefes pueden ser más prácticos y enfocados en soluciones a corto plazo.</li>
+<li>Desarrollo de habilidades: Los líderes tienen una mayor tendencia a desarrollar las habilidades de su equipo y a fomentar un ambiente de aprendizaje y crecimiento. Los jefes pueden centrarse más en la productividad y el rendimiento.</li>
+</ol>
+
