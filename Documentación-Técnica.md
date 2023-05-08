@@ -43,7 +43,7 @@
 <br>
 
 <h1>Documentación de proveedores de Terraform</h1>
-<p>[Documentación de proveedores ](href:https://registry.terraform.io/namespaces/hashicorp)</p>
+<p><a href="https://registry.terraform.io/namespaces/hashicorp">Visitar HashiCorp en Terraform Registry</a></p>
 <ul>
   <li>Amazon Web Services (AWS)</li>
   <li>Microsoft Azure</li>
