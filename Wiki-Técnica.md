@@ -189,7 +189,7 @@
 
 <br>
 <h2>Diferencias entre servidor y appliance</h2>
-<p>n servidor es un equipo de computación que proporciona servicios o recursos a otras computadoras o dispositivos en una red. Estos servicios pueden incluir almacenamiento de archivos, impresión, correo electrónico, acceso a bases de datos, etc. Los servidores pueden ser configurados con diferentes sistemas operativos y software para adaptarse a las necesidades de la red.</p>
+<p>Un servidor es un equipo de computación que proporciona servicios o recursos a otras computadoras o dispositivos en una red. Estos servicios pueden incluir almacenamiento de archivos, impresión, correo electrónico, acceso a bases de datos, etc. Los servidores pueden ser configurados con diferentes sistemas operativos y software para adaptarse a las necesidades de la red.</p>
 
 <p>Un appliance es un dispositivo de hardware preconfigurado y optimizado para una tarea o función específica. Los appliances suelen ser diseñados para ser fáciles de instalar y configurar, lo que los hace ideales para usuarios que no tienen conocimientos técnicos avanzados. Algunos ejemplos de appliances incluyen dispositivos de seguridad, como firewalls y sistemas de detección de intrusiones, y dispositivos de almacenamiento, como unidades de copia de seguridad.</p>
 <br>
