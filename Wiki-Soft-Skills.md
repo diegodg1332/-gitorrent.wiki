@@ -5,7 +5,7 @@
 <p>Las soft skills pueden incluir habilidades como la empatía, la comunicación efectiva, la gestión del tiempo, la resolución de conflictos, la toma de decisiones, la creatividad, la adaptabilidad, la inteligencia emocional y la capacidad de trabajar en equipo. Estas habilidades son cada vez más valoradas por los empleadores en el mercado laboral actual, ya que se considera que son esenciales para el éxito profesional y para la construcción de relaciones positivas en el lugar de trabajo.</p>
 <br>
 <br>
-# Como dar un buen Feedback
+<h1>Como dar un buen Feedback</h1>
 <p>Dar un buen feedback es una habilidad importante para cualquier persona que trabaje en equipo y quiera ayudar a otros a mejorar en su trabajo. Aquí te presento algunos consejos para dar un buen feedback</p>
 
 <ol>
@@ -21,7 +21,7 @@
 </ol>
 <br>
 <br>
-#  Diferencias entre jefe y lider
+<h1>Diferencias entre jefe y líder</h1>
 <ol>
 <li>Enfoque en las personas: Un líder se enfoca en las personas y en sus necesidades, mientras que un jefe se enfoca más en las tareas y los resultados.</li>
 <li>Empatía: Los líderes tienen una mayor capacidad de empatía, lo que les permite entender y responder a las necesidades de su equipo. Los jefes pueden carecer de esta habilidad y tomar decisiones más basadas en la lógica y el razonamiento.</li>
