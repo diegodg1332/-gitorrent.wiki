@@ -42,7 +42,7 @@ Nuestro nombre ha nacido de un increíble brainstorming en común después del p
     Igual que el mismo código fuente siempre genera el
      mismo binario, un modelo de IaC genera el mismo entorno cada 
      vez que se implementa.</p>
-<p>Aquí hay algunos ejemplos de infraestructura como código:</p>
+<p>Algunos <h3>ejemplos de infraestructura como código:<h3/></p>
 >ul>
 <li>Herramientas de automatización de infraestructura como código, como Ansible, Chef y Puppet. Estas herramientas utilizan lenguajes de programación específicos para definir la infraestructura y automatizar su configuración y gestión.</li>
 
@@ -84,7 +84,7 @@ Nuestro nombre ha nacido de un increíble brainstorming en común después del p
 <h2>Red SAN (Storage Area Network)</h2>
 <p>Una red SAN (Storage Area Network) es un tipo de red de almacenamiento que se utiliza para conectar dispositivos de almacenamiento, como discos duros, cintas magnéticas y unidades de estado sólido (SSD), a servidores y estaciones de trabajo. En una red SAN, los dispositivos de almacenamiento se conectan a través de una red de alta velocidad dedicada y separada de la red de computadoras convencional.</p>
 
-<p>La arquitectura de una red SAN se compone de los siguientes elementos:</p>
+<p><h3>La arquitectura de una red SAN</h3> se compone de los siguientes elementos:</p>
 
 * Dispositivos de almacenamiento: como discos duros y matrices de discos, que proporcionan capacidad de almacenamiento a la red.
 
@@ -96,7 +96,7 @@ Nuestro nombre ha nacido de un increíble brainstorming en común después del p
 
 <p>La principal ventaja de una red SAN es que proporciona un alto rendimiento y una gran capacidad de almacenamiento que se pueden compartir entre varios hosts. Además, la separación de la red SAN de la red de computadoras convencional también mejora la seguridad y la disponibilidad de los datos almacenados.</p>
 
-<p>Aquí hay un ejemplo visual de una red SAN básica:</p>
+<p>Wjemplo visual de una red SAN básica:</p>
 
 ![San](https://user-images.githubusercontent.com/131359837/235902738-b835a801-250b-4c27-80eb-b650c40fc4bd.png)
 
@@ -172,6 +172,18 @@ Nuestro nombre ha nacido de un increíble brainstorming en común después del p
 <p>Coveo es una plataforma de búsqueda empresarial que utiliza inteligencia artificial y aprendizaje automático para proporcionar resultados de búsqueda relevantes y personalizados. La plataforma se integra con diferentes fuentes de datos empresariales y ofrece soluciones de búsqueda para diferentes casos de uso, como búsqueda en el sitio web, búsqueda de atención al cliente, búsqueda de contenido empresarial y búsqueda de conocimiento empresarial.</p>
 
 <br>
+<br>
+<h2>RPO y RTO</h2>
+<p>RPO significa "Recovery Point Objective" u objetivo de punto de recuperación. Se refiere al período de tiempo máximo en el que se pueden perder los datos sin que esto afecte significativamente a la operación normal del sistema. En otras palabras, es el punto en el tiempo hacia el cual una organización puede recuperar sus datos después de un desastre.</p>
+
+<p>RTO significa "Recovery Time Objective" u objetivo de tiempo de recuperación. Se refiere al período de tiempo en el que se espera que un sistema o servicio vuelva a estar disponible después de un desastre o interrupción. En otras palabras, es el tiempo máximo que se puede permitir que el sistema esté inactivo antes de que se produzcan consecuencias graves para el negocio.</p>
+
+<p>Ambos términos son críticos para la planificación de la continuidad del negocio y la recuperación de desastres, y es importante que una organización establezca objetivos claros de RPO y RTO para garantizar una recuperación efectiva en caso de interrupciones del sistema.</p>
+
+
+
+
+
 
 <div id="terraform"><h2>TERRAFORM</h2></div>
 <h3>Comandos de Terraform</h3>
