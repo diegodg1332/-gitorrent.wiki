@@ -181,7 +181,7 @@
 <h1>Appliance</h1>
 <p>Un appliance es un dispositivo de hardware especializado y preconfigurado para realizar una tarea o función específica, lo que lo hace fácil de instalar, configurar y usar para los usuarios.</p>
 <br>
-<h3>Ejemplos de appliance</h3>
+<h2>Ejemplos de appliance</h2>
 <ul>
 <p>
 <li>Firewall de red: Un appliance de firewall de red es un dispositivo de hardware que se utiliza para proteger una red de computadoras de amenazas externas. Los firewalls pueden filtrar el tráfico de red para bloquear el acceso no autorizado y detectar y prevenir intrusiones.</li>
