@@ -64,7 +64,7 @@
      de operaciones de TI.</p>
      <br>
 
-![DevOps1](https://user-images.githubusercontent.com/131359837/236206936-f960eb72-f7df-4584-94f1-e83b7ae8ba1e.png)
+<img src=https://user-images.githubusercontent.com/131359837/236206936-f960eb72-f7df-4584-94f1-e83b7ae8ba1e.png height="400">
 
 <br>
 <p>DevOps describe un proceso de desarrollo de software y un cambio de cultura 
