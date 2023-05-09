@@ -262,7 +262,7 @@
 <p>_Comando output_</p>
 <p>El comando terraform init se utiliza para inicializar una configuración de Terraform. Este es el primer comando que se debe ejecutar para cualquier configuración de Terraform nueva o existente.</p>
 
-
+* terraform output [options] [name]
 
 <p>Opciones:</p>
 
