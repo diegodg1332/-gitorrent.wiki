@@ -10,7 +10,7 @@
 
 <ol>
 <p>
-<li>Sé específico: Al dar feedback, asegúrate de ser específico sobre lo que quieres comentar. En lugar de decir "hizo un buen trabajo", trata de señalar las cosas específicas que fueron bien.</li>
+<li><b>Sé específico:<b> Al dar feedback, asegúrate de ser específico sobre lo que quieres comentar. En lugar de decir "hizo un buen trabajo", trata de señalar las cosas específicas que fueron bien.</li>
 <li>Sé constructivo: En lugar de criticar, trata de dar sugerencias constructivas para mejorar. En lugar de decir "esto está mal", di "esto podría mejorarse de esta manera".</li>
 <li>Sé oportuno: Da el feedback en el momento adecuado, preferiblemente poco después de que se haya producido el comportamiento o trabajo que deseas comentar.</li>
 <li>Sé objetivo: Trata de ser objetivo y evitar comentarios emocionales. Utiliza datos y hechos para respaldar tus comentarios.</li>
