@@ -133,7 +133,7 @@
 
 <p>La principal ventaja de una red SAN es que proporciona un alto rendimiento y una gran capacidad de almacenamiento que se pueden compartir entre varios hosts. Además, la separación de la red SAN de la red de computadoras convencional también mejora la seguridad y la disponibilidad de los datos almacenados.</p>
 
-<p>Wjemplo visual de una red SAN básica:</p>
+<p>Ejemplo visual de una red SAN básica:</p>
 
 ![San](https://user-images.githubusercontent.com/131359837/235902738-b835a801-250b-4c27-80eb-b650c40fc4bd.png)
 
