@@ -270,13 +270,5 @@
 * -state=path - Ruta al archivo de estado. El valor predeterminado es “terraform.tfstate”. Se ignora cuando se utiliza el estado remoto .
 * -module=module_name - La ruta del módulo que ha -module=module_name salida. Por defecto es la ruta raíz. Otros módulos se pueden especificar mediante una lista separada por períodos. Ejemplo: “foo” haría referencia al módulo “foo” pero “foo.bar” haría referencia al módulo “bar” en el módulo “foo”.
 
-<p>_Comando show_</p>
-<p>El comando terraform show se utiliza para proporcionar una salida legible para humanos desde un archivo de estado o de plan.</p>
 
-* terraform show [options] [path]
-
-<p>Opciones:</p>
-
-* -module-depth=n - Especifica la profundidad de los módulos a mostrar en la salida. De forma predeterminada, esto es -1, lo que ampliará todo.
-* -no-color - Desactiva la salida con color.
 
