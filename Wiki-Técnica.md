@@ -178,6 +178,7 @@
 <br>
 <h1>Appliance</h1>
 <p>Un appliance es un dispositivo de hardware especializado y preconfigurado para realizar una tarea o función específica, lo que lo hace fácil de instalar, configurar y usar para los usuarios.</p>
+<p>Algunos ejemplos comunes de appliances incluyen servidores de correo electrónico, firewalls, dispositivos de almacenamiento, dispositivos de seguridad de red, entre otros. Los appliances también pueden ser virtuales y ejecutarse en servidores virtuales en la nube o en centros de datos locales.</p>
 <br>
 <h2>Ejemplos de appliance</h2>
 <ul>
