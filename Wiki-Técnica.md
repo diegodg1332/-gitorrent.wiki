@@ -75,7 +75,7 @@
 <br>
 
 
-![Devops](https://user-images.githubusercontent.com/131359837/236808431-0b954f52-017c-49c0-8eb1-325c17c5a4be.svg)
+<img src=https://user-images.githubusercontent.com/131359837/236808431-0b954f52-017c-49c0-8eb1-325c17c5a4be.svg height="400">
 
 <br>
 
