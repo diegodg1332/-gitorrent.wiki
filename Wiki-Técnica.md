@@ -31,7 +31,7 @@
     middleware, herramientas y más.</p>
 <br>
 <h1>IaaS</h1>
-<img src=https://sam-solutions.us/wp-content/uploads/IAAS-cover-min.png height="400">
+<img src=https://sam-solutions.us/wp-content/uploads/IAAS-cover-min.png height="300">
 
 <p>La infraestructura como servicio (IaaS) es un modelo de servicio 
     en la nube que ofrece recursos de infraestructura bajo demanda, como computación, 
