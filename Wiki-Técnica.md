@@ -242,7 +242,7 @@
   Con Terraform, los equipos de operaciones pueden automatizar la creación y actualización de infraestructuras complejas y repetitivas. Esto les permite dedicar más tiempo a tareas de mayor valor, como la innovación y el desarrollo de nuevas características para sus aplicaciones y servicios.
 </p>
 
-<h3>Comandos de Terraform</h3>
+<h3>Comandos básicos de Terraform</h3>
 <p>Es una herramienta de codificación declarativa que permite a los desarrolladores utilizar un lenguaje de configuración denominado HCL (HashiCorp Configuration Language) para describir la nube de "estado final" deseada o la infraestructura local para ejecutar una aplicación.</p>
 <p>_Comando init_</p>
 <p>El comando terraform init se utiliza para inicializar una configuración de Terraform. Este es el primer comando que se debe ejecutar para cualquier configuración de Terraform nueva o existente.</p>
