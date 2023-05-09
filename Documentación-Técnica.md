@@ -16,7 +16,7 @@
 <li><b> git push --set-upstream origin _<nombre> </b> Asocia una rama local con una rama remota existente</li>
 </ul>
 
-<h3><b>Alias para que el comando log muestre las ramas por colores y mas entendible</b></h3>
+<h3><b>Alias para que el comando log muestre las ramas por colores y más entendible</b></h3>
 <p>git config --global alias.lg "log --graph --abbrev-commit --decorate --format=format:'%C(bold blue)%h%C(reset) - %C(bold green)(%ar)%C(reset) %C(white)%s%C(reset) %C(dim white)- %an%C(reset)%C(bold yellow)%d%C(reset)' --all" </p>
 
 
