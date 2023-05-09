@@ -5,7 +5,7 @@
 ![organigrama](https://user-images.githubusercontent.com/131359837/236206871-88e6495f-72ed-4910-abfd-5196aa7c4367.png)
 
 <h1>SAP</h1>
-<img src=https://www.cio.com/wp-content/uploads/2021/12/8_sap-100733134-orig-1.jpg?quality=50&strip=all height="300">
+<img src=https://www.cio.com/wp-content/uploads/2021/12/8_sap-100733134-orig-1.jpg?quality=50&strip=all height="400">
 <p>SAP es una empresa de software que ofrece soluciones empresariales para una amplia variedad de sectores, como la industria manufacturera, la banca, el comercio minorista y muchos otros. Sus soluciones permiten a las empresas gestionar sus operaciones de manera más eficiente y efectiva, ayudándolas a tomar decisiones basadas en datos y a optimizar sus procesos de negocio.</p>
 <p>En el contexto de las TIC (Tecnologías de la Información y la Comunicación), SAP es una de las principales soluciones de software de gestión empresarial que se utilizan en todo el mundo. Las empresas utilizan SAP para gestionar una amplia variedad de funciones empresariales, como finanzas, logística, recursos humanos, producción, ventas y más.</p>
 <p>Con la ayuda de las soluciones de SAP, las empresas pueden integrar sus procesos empresariales y tener una visión más completa de sus operaciones. Además, SAP ofrece herramientas de análisis y visualización de datos que pueden ayudar a las empresas a identificar oportunidades de mejora y a tomar decisiones informadas.</p>
