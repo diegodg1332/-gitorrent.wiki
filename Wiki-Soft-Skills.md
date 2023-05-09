@@ -11,12 +11,12 @@
 <ol>
 <p>
 <li><b>Sé específico:</b> Al dar feedback, asegúrate de ser específico sobre lo que quieres comentar. En lugar de decir "hizo un buen trabajo", trata de señalar las cosas específicas que fueron bien.</li>
-<li>Sé constructivo: En lugar de criticar, trata de dar sugerencias constructivas para mejorar. En lugar de decir "esto está mal", di "esto podría mejorarse de esta manera".</li>
-<li>Sé oportuno: Da el feedback en el momento adecuado, preferiblemente poco después de que se haya producido el comportamiento o trabajo que deseas comentar.</li>
-<li>Sé objetivo: Trata de ser objetivo y evitar comentarios emocionales. Utiliza datos y hechos para respaldar tus comentarios.</li>
-<li>Sé honesto: Asegúrate de ser honesto y transparente al dar feedback. Si tienes algún problema o preocupación, comunícalo de manera clara y respetuosa.</li>
-<li>Sé respetuoso: Trata de dar feedback de manera respetuosa y constructiva, evita cualquier crítica personal o comentario ofensivo.</li>
-<li>Sé claro: Asegúrate de que el receptor entienda claramente lo que estás diciendo y que esté dispuesto a escuchar y trabajar en las áreas que necesita mejorar.</li>
+<li><b>Sé constructivo:</b> En lugar de criticar, trata de dar sugerencias constructivas para mejorar. En lugar de decir "esto está mal", di "esto podría mejorarse de esta manera".</li>
+<li><b>Sé oportuno:</b> Da el feedback en el momento adecuado, preferiblemente poco después de que se haya producido el comportamiento o trabajo que deseas comentar.</li>
+<li><b>Sé objetivo:</b> Trata de ser objetivo y evitar comentarios emocionales. Utiliza datos y hechos para respaldar tus comentarios.</li>
+<li><b>Sé honesto:</b> Asegúrate de ser honesto y transparente al dar feedback. Si tienes algún problema o preocupación, comunícalo de manera clara y respetuosa.</li>
+<li><b>Sé respetuoso:</b> Trata de dar feedback de manera respetuosa y constructiva, evita cualquier crítica personal o comentario ofensivo.</li>
+<li><b>Sé claro:</b> Asegúrate de que el receptor entienda claramente lo que estás diciendo y que esté dispuesto a escuchar y trabajar en las áreas que necesita mejorar.</li>
 </p>
 </ol>
 <br>
@@ -29,5 +29,5 @@
 <li>Resolución de problemas: Los líderes a menudo son más innovadores y creativos en la resolución de problemas, mientras que los jefes pueden ser más prácticos y enfocados en soluciones a corto plazo.</li>
 <li>Desarrollo de habilidades: Los líderes tienen una mayor tendencia a desarrollar las habilidades de su equipo y a fomentar un ambiente de aprendizaje y crecimiento. Los jefes pueden centrarse más en la productividad y el rendimiento.</li>
 </ol>
-<img width="287" alt="caracterisitcas_liderazgo" src="https://user-images.githubusercontent.com/131359837/236805774-2fc5ab08-df92-4958-97bf-7f6ae60d9824.png">
+<img width="287" alt="características_liderazgo" src="https://user-images.githubusercontent.com/131359837/236805774-2fc5ab08-df92-4958-97bf-7f6ae60d9824.png">
 
