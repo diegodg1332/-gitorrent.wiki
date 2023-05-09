@@ -33,6 +33,7 @@
 <h1>IaaS</h1>
  <!--insertar aqui una imagen-->
 ![saas,paas,iaas](https://user-images.githubusercontent.com/131359837/234939985-5aeffdd6-a0e3-4c2b-8e65-0b9e240d0499.png)
+<img src=https://sam-solutions.us/wp-content/uploads/IAAS-cover-min.png>
 
 <p>La infraestructura como servicio (IaaS) es un modelo de servicio 
     en la nube que ofrece recursos de infraestructura bajo demanda, como computación, 
