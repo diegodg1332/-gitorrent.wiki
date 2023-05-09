@@ -133,7 +133,7 @@
 
 <p>Ejemplo visual de una red SAN básica:</p>
 
-![San](https://user-images.githubusercontent.com/131359837/235902738-b835a801-250b-4c27-80eb-b650c40fc4bd.png)
+<img src=https://user-images.githubusercontent.com/131359837/235902738-b835a801-250b-4c27-80eb-b650c40fc4bd.png height="400">
 
 <b>
 <h1>Fibra Óptica Oscura</h1>
