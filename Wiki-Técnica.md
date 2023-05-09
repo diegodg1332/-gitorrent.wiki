@@ -6,6 +6,7 @@
 
 <h1>SAP</h1>
 ![SAP](https://user-images.githubusercontent.com/131359837/236815351-86f39ab2-cb02-4fae-bcb1-123fae492dab.jpg)
+https://www.google.com/url?sa=i&url=https%3A%2F%2Fen.wikipedia.org%2Fwiki%2FSAP&psig=AOvVaw3Ebu3qYQ9E2Bq6xf5mqzKf&ust=1683705854630000&source=images&cd=vfe&ved=0CA4QjRxqFwoTCJCa7J3j5_4CFQAAAAAdAAAAABAI
 
 <p>SAP es una empresa de software que ofrece soluciones empresariales para una amplia variedad de sectores, como la industria manufacturera, la banca, el comercio minorista y muchos otros. Sus soluciones permiten a las empresas gestionar sus operaciones de manera más eficiente y efectiva, ayudándolas a tomar decisiones basadas en datos y a optimizar sus procesos de negocio.</p>
 <p>En el contexto de las TIC (Tecnologías de la Información y la Comunicación), SAP es una de las principales soluciones de software de gestión empresarial que se utilizan en todo el mundo. Las empresas utilizan SAP para gestionar una amplia variedad de funciones empresariales, como finanzas, logística, recursos humanos, producción, ventas y más.</p>
