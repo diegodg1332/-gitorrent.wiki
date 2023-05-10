@@ -31,3 +31,9 @@
 </ol>
 <img width="287" alt="características_liderazgo" src="https://user-images.githubusercontent.com/131359837/236805774-2fc5ab08-df92-4958-97bf-7f6ae60d9824.png">
 
+<h1>TEAM BUILDING by Jorge</h1>
+<p>Lo más importante del <b>trabajo en equipo</b>: respeto, comunicación, confianza, motivación, objetivo común, resiliencia, compromiso, organización, ESCUCHAR, química de equipo, interés, confianza en uno mismo, transparencia, etc.</p>
+<p>Es importante recordar que:</p>
+<li>Todo parte de la <b>RESPONSABILIDAD INDIVIDUAL</b></li>
+<li>Todos somos personas</li>
+<li>No tener miedo de salir de nuestra zona de comfort</li>
