@@ -14,6 +14,9 @@
 <li><b> git checkout <Nombre de la rama> </b> moverse entre ramas</li>
 <li><b> git push --all </b> Pushea todas las ramas</li>
 <li><b> git push --set-upstream origin _<nombre> </b> Asocia una rama local con una rama remota existente</li>
+<li><b> git fetch </b> descarga los últimos cambios de un repositorio remoto a una rama local, sin fusionar los cambios con la rama actual</li>
+<li><b> git merge </b> combina los cambios de dos o más ramas de un repositorio, fusionando el código en una sola rama</li>
+<li><b> git rebase </b> permite cambiar la base de una rama a otra, reescribiendo la historia del proyecto de forma más lineal, es decir, los cambios de una rama se aplican directamente sobre otra rama, en lugar de crear una nueva fusión.</li>
 </ul>
 
 <h3><b>Alias para que el comando log muestre las ramas por colores y más entendible</b></h3>
