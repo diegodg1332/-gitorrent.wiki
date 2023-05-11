@@ -12,6 +12,7 @@
 <li><b> git commit -m</b> "Nombre del commit" </li>
 <li><b> git commit --amend -m "Nombre del commit"</b> Si te equivocas y escribes mal el mensaje puedes usar(en el ultimo commit hecho)</li>
 <li><b> git checkout <Nombre de la rama> </b> moverse entre ramas</li>
+<li><b> git checkout -- . </b> reconstruye el proyecto a como estaba en el último commit</li>
 <li><b> git push --all </b> Pushea todas las ramas</li>
 <li><b> git push --set-upstream origin _<nombre> </b> Asocia una rama local con una rama remota existente</li>
 <li><b> git fetch </b> descarga los últimos cambios de un repositorio remoto a una rama local, sin fusionar los cambios con la rama actual</li>
