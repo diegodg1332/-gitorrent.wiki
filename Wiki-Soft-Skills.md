@@ -1,11 +1,11 @@
-# Soft Skills: Definición
+# 📌Soft Skills: Definición
 
 <p>Soft skills son un conjunto de habilidades y características personales que permiten a una persona interactuar eficazmente con los demás, trabajar bien en equipo, comunicarse de manera efectiva, resolver problemas y adaptarse a los cambios en el entorno laboral y social. Estas habilidades no están directamente relacionadas con conocimientos técnicos o habilidades específicas de una profesión, sino que se refieren a la forma en que una persona se relaciona y comunica con otros, su capacidad para aprender y adaptarse, y su actitud en el trabajo y en la vida en general.</p>
 
 <p>Las soft skills pueden incluir habilidades como la empatía, la comunicación efectiva, la gestión del tiempo, la resolución de conflictos, la toma de decisiones, la creatividad, la adaptabilidad, la inteligencia emocional y la capacidad de trabajar en equipo. Estas habilidades son cada vez más valoradas por los empleadores en el mercado laboral actual, ya que se considera que son esenciales para el éxito profesional y para la construcción de relaciones positivas en el lugar de trabajo.</p>
 <br>
 <br>
-<h1>Como dar un buen Feedback</h1>
+<h1>📌 Como dar un buen Feedback</h1>
 <p>Dar un buen feedback es una habilidad importante para cualquier persona que trabaje en equipo y quiera ayudar a otros a mejorar en su trabajo. Aquí te presento algunos consejos para dar un buen feedback</p>
 
 <ol>
@@ -21,7 +21,7 @@
 </ol>
 <br>
 <br>
-<h1>Diferencias entre jefe y líder</h1>
+<h1>📌 Diferencias entre jefe y líder</h1>
 <ol>
 <li><u>Enfoque en las personas:</u> Un líder se enfoca en las personas y en sus necesidades, mientras que un jefe se enfoca más en las tareas y los resultados.</li>
 <li><u>Empatía:</u> Los líderes tienen una mayor capacidad de empatía, lo que les permite entender y responder a las necesidades de su equipo. Los jefes pueden carecer de esta habilidad y tomar decisiones más basadas en la lógica y el razonamiento.</li>
@@ -31,7 +31,7 @@
 </ol>
 <img width="287" alt="características_liderazgo" src="https://user-images.githubusercontent.com/131359837/236805774-2fc5ab08-df92-4958-97bf-7f6ae60d9824.png">
 
-<h1>TEAM BUILDING by Jorge</h1>
+<h1>📌 TEAM BUILDING by Jorge</h1>
 <p>Lo más importante del <b>trabajo en equipo</b>: respeto, comunicación, confianza, motivación, objetivo común, resiliencia, compromiso, organización, ESCUCHAR, química de equipo, interés, confianza en uno mismo, transparencia, etc.</p>
 <p>Es importante recordar que:</p>
 <li>Todo parte de la <b>RESPONSABILIDAD INDIVIDUAL</b></li>
