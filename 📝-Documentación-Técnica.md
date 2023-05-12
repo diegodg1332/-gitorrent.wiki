@@ -20,7 +20,7 @@
 <li><b> git rebase </b> permite cambiar la base de una rama a otra, reescribiendo la historia del proyecto de forma más lineal, es decir, los cambios de una rama se aplican directamente sobre otra rama, en lugar de crear una nueva fusión.</li>
 </ul>
 
-<h3><b>📌 Alias para que el comando log muestre las ramas por colores y más entendible</b></h3>
+<h3><b>Alias para que el comando log muestre las ramas por colores y más entendible</b></h3>
 <p>git config --global alias.lg "log --graph --abbrev-commit --decorate --format=format:'%C(bold blue)%h%C(reset) - %C(bold green)(%ar)%C(reset) %C(white)%s%C(reset) %C(dim white)- %an%C(reset)%C(bold yellow)%d%C(reset)' --all" </p>
 
 
@@ -46,7 +46,7 @@
 <br>
 <br>
 
-<h1>Documentación de proveedores de Terraform</h1>
+<h1>📌 Documentación de proveedores de Terraform</h1>
 <p><a href="https://registry.terraform.io/namespaces/hashicorp">Visitar HashiCorp en Terraform Registry</a></p>
 <ul>
   <li>Amazon Web Services (AWS)</li>
