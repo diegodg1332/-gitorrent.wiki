@@ -1,4 +1,4 @@
-<h1>Comandos básicos de Git:</h1>
+<h1>📌 Comandos básicos de Git:</h1>
 <ul>
 <li> <b>git add .</b> hace seguimiento a todos los archivos del directorio.</li>
 <li> <b>git push</b>  Mandar archivos de local a GitHub</li>
