@@ -58,3 +58,9 @@
   <li>Linode</li>
   <li>OpenStack</li>
 </ul>
+
+
+# BASES DE DATOS
+
+TABLESPACE: Una tablespace es un contenedor lógico que se utiliza para almacenar datos relacionados. Una tablespace es una unidad de almacenamiento lógico que se asigna a uno o más archivos físicos en el sistema operativo.
+
