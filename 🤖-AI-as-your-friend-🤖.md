@@ -1,1 +1,1 @@
-![AI](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.ideal.es%2Fsociedad%2Fciencia-imposible-inteligencia-artificial-20230514005101-ntrc.html&psig=AOvVaw0cIglpZwshSVXF2iU5xQti&ust=1684308805084000&source=images&cd=vfe&ved=0CBIQjRxqFwoTCOi9hLKp-f4CFQAAAAAdAAAAABAE)
+![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.lavanguardia.com%2Fandro4all%2Ftecnologia%2Fpuede-dejar-sin-trabajo-a-los-programadores-esta-inteligencia-artificial-es-temible&psig=AOvVaw0cIglpZwshSVXF2iU5xQti&ust=1684308805084000&source=images&cd=vfe&ved=0CBIQjRxqFwoTCOi9hLKp-f4CFQAAAAAdAAAAABAJ)
