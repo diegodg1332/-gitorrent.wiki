@@ -11,3 +11,5 @@ Con la aparición de las nuevas inteligencias artificiales han salido también a
 - Ética y responsabilidad: A medida que los sistemas de inteligencia artificial se vuelven más sofisticados y autónomos, surgen preguntas sobre la responsabilidad y ética en su uso. ¿Quién es responsable si un sistema de IA toma una decisión errónea o dañina? ¿Cómo se garantiza la transparencia y la rendición de cuentas en los algoritmos y procesos de toma de decisiones?
 
 - Invasividad y desplazamiento en el entorno laboral: A medida que las inteligencias artificiales se vuelven más capaces de realizar tareas que antes eran realizadas por humanos, existe el temor de que se produzca un desplazamiento laboral masivo. Algunos puestos de trabajo pueden volverse obsoletos o automatizarse, lo que puede tener un impacto negativo en ciertos sectores y profesiones.
+
+Al final del día, las inteligencias artificiales han demostrado ser un avance significativo en diversos ámbitos y sectores. No obstante, también es importante tener en cuenta las consideraciones éticas asociadas a la implementación de dicha tecnología.
