@@ -37,3 +37,20 @@
 <li>Todo parte de la <b>RESPONSABILIDAD INDIVIDUAL</b></li>
 <li>Todos somos personas</li>
 <li>No tener miedo de salir de nuestra zona de comfort</li>
+
+
+<h1> Gestión de Proyecto MASTERCLASS </h1>
+
+¿Que es un proyecto?
+Conjunto de tareas organizadas que busca cumplir unos objetivos definidos mediante la organización
+<img width="1076" alt="image" src="https://github.com/diegodg1332/-gitorrent/assets/131439287/35de0060-a384-4d22-bef1-8f3a0b97c8b4">
+
+## Procesos clave
+
+* Definición de objetivos y alcance
+* Planificación de tareas y recursos
+* Seguimiento del progreso y control de calidad
+* Comunicación 
+* Gestión de cambios
+
+<img width="702" alt="image" src="https://github.com/diegodg1332/-gitorrent/assets/131439287/3071c377-a2fa-4824-80a2-432c2b8cb037">
