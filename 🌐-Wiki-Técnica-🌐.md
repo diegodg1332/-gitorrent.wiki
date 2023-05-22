@@ -224,14 +224,7 @@
 <p>Además de permitir el acceso a Internet para dispositivos en una red privada, la NAT también proporciona cierta protección contra ataques externos al ocultar las direcciones IP de los dispositivos en la red privada. Sin embargo, la NAT no es una solución completa de seguridad y se deben tomar otras medidas para proteger una red de ataques malintencionados.</p>
 
 
-
-
-
-
-
-
-
-<div id="terraform"><h1>📌 Terraform</h1></div>
+<h1>📌 Terraform</h1>
 <p>Terraform es una herramienta de código abierto para la gestión de la<a href="#iac"> infraestructura como código (IaC)</a>. Con Terraform, los equipos de operaciones pueden definir, gestionar y automatizar la infraestructura de sus aplicaciones y servicios de manera programática. Terraform permite a los usuarios definir su infraestructura como código y luego desplegarla de manera consistente y repetible, reduciendo los errores y mejorando la eficiencia.
 </p>
 
@@ -242,47 +235,7 @@
   Con Terraform, los equipos de operaciones pueden automatizar la creación y actualización de infraestructuras complejas y repetitivas. Esto les permite dedicar más tiempo a tareas de mayor valor, como la innovación y el desarrollo de nuevas características para sus aplicaciones y servicios.
 </p>
 
-<h3>Comandos básicos de Terraform</h3>
-<p>Es una herramienta de codificación declarativa que permite a los desarrolladores utilizar un lenguaje de configuración denominado HCL (HashiCorp Configuration Language) para describir la nube de "estado final" deseada o la infraestructura local para ejecutar una aplicación.</p>
-<p>_Comando init_</p>
-<p>El comando terraform init se utiliza para inicializar una configuración de Terraform. Este es el primer comando que se debe ejecutar para cualquier configuración de Terraform nueva o existente.</p>
-
-* terraform init [options] [SOURCE] [PATH]
-<p>Opciones:</p>
-
-* -backend=true - Inicializa el backend para este entorno.
-* -backend-config=value - El valor puede ser una ruta a un archivo HCL o una cadena en el formato de ‘key = value’. Esto especifica la configuración adicional para combinar para el backend. Esto se puede especificar varias veces. Los indicadores especificados más adelante en la línea anulan los especificados anteriormente si entran en conflicto.
-* -get=true - Descargue cualquier módulo para esta configuración.
-* -input=true - Solicite información interactiva si es necesario. Si esto es falso y la entrada es init , init error.
-* -lock=true - Bloquea el archivo de estado cuando se admite el bloqueo.
-* -lock-timeout=0s - Duración de volver a intentar un bloqueo de estado.
-* -no-color - Si se especifica, la salida no contendrá ningún color.
-* -force-copy - Suprime las indicaciones sobre la copia de datos de estado. Esto es equivalente a proporcionar un “sí” a todos los mensajes de confirmación.
-
-<p>_Comando output_</p>
-<p>El comando terraform init se utiliza para inicializar una configuración de Terraform. Este es el primer comando que se debe ejecutar para cualquier configuración de Terraform nueva o existente.</p>
-
-* terraform output [options] [name]
-
-<p>Opciones:</p>
-
-* -json - Si se especifica, las salidas se formatean como un objeto JSON, con una clave por salida. Si se especifica [name] , sólo se devolverá la salida especificada. Esto se puede canalizar en herramientas tales como jq para el procesamiento adicional.
-* -state=path - Ruta al archivo de estado. El valor predeterminado es “terraform.tfstate”. Se ignora cuando se utiliza el estado remoto .
-* -module=module_name - La ruta del módulo que ha -module=module_name salida. Por defecto es la ruta raíz. Otros módulos se pueden especificar mediante una lista separada por períodos. Ejemplo: “foo” haría referencia al módulo “foo” pero “foo.bar” haría referencia al módulo “bar” en el módulo “foo”.
-
-<p>_Comando show_</p>
-<p>El comando terraform show se utiliza para proporcionar una salida legible para humanos desde un archivo de estado o de plan.</p>
-
-* terraform show [options] [path]
-
-<p>Opciones:</p>
-
-* -module-depth=n - Especifica la profundidad de los módulos a mostrar en la salida. De forma predeterminada, esto es -1, lo que ampliará todo.
-* -no-color - Desactiva la salida con color.
-
-
-
-## Metodologías de desarrollo
+## <h1>Metodologías de desarrollo </h1>
 Las metodologías de desarrollo se definen como un conjunto de actividades llevadas a cabo para desarrollar y poner en marcha un Sistema de Información.
 
 Hay 8 tipos distinto de metodologías de desarrollo:
@@ -323,7 +276,7 @@ Es una técnica concebida para desarrollar un buen software en poco tiempo. El o
 **Programación externa (XP)**
 Está diseñada para producir software de alta calidad de manera eficiente y en un entorno constante, se centra en la entrega de software funcional a los clientes a través de un ciclo de desarrollo interactivo e incremental.
 
-## Metodología UPM
+<h1> Metodología UPM </h1>
 
 La metodología UPM o _Unified Project Management_ es una metodología de gestión de proyectos propia de Capgemini que consiste en 17 áreas de control sobre las que encontramos tareas y actividades ya definidas que, en caso de surgir algún problema, bastaría con mirar la documentación que tenemos en cada una de ellas. Lo que nos daría una lista de puntos o _checklist_ para saber qué podemos hacer, cómo podemos solucionarlo, es decir, nos proporcciona alternativas y herramientas de trabajo para averiguar cómo podemos resolver el problema.
 <br>
