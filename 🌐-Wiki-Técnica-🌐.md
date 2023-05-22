@@ -323,6 +323,15 @@ Es una técnica concebida para desarrollar un buen software en poco tiempo. El o
 **Programación externa (XP)**
 Está diseñada para producir software de alta calidad de manera eficiente y en un entorno constante, se centra en la entrega de software funcional a los clientes a través de un ciclo de desarrollo interactivo e incremental.
 
+## Metodología UPM
+
+La metodología UPM o _Unified Project Management_ es una metodología de gestión de proyectos propia de Capgemini que consiste en 17 áreas de control sobre las que encontramos tareas y actividades ya definidas que, en caso de surgir algún problema, bastaría con mirar la documentación que tenemos en cada una de ellas. Lo que nos daría una lista de puntos o _checklist_ para saber qué podemos hacer, cómo podemos solucionarlo, es decir, nos proporcciona alternativas y herramientas de trabajo para averiguar cómo podemos resolver el problema.
+<br>
+Estas áreas pueden afectar a las diferentes etapas de un proyecto (start-up, execution & closed-down), por lo que tendremos una serie de puntos que pueden solucionar cambios inesperados en el proyecto, por ejemplo el cliente quiere cambiar la idea principal del proyecto por una completamente diferente.
+
+![image](https://github.com/diegodg1332/-gitorrent/assets/131358235/4de42b42-14cb-45cf-a6f7-b4851a654c26)
+
+
 <h1>Microsoft Azure</h1>
 <p>Azure es la plataforma de servicios en la nube de Microsoft. Ofrece servicios básicos de alojamiento en la nube como máquinas virtuales, servicios avanzados en la nube como el despliegue impulsado por el motor de Kubernetes, aprendizaje en máquina, servicios de bot impulsados por IA y más.
 
