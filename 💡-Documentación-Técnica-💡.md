@@ -115,3 +115,38 @@
 
 TABLESPACE: Una tablespace es un contenedor lógico que se utiliza para almacenar datos relacionados. Una tablespace es una unidad de almacenamiento lógico que se asigna a uno o más archivos físicos en el sistema operativo.
 
+<h1> 📌 Microsoft Azure</h1>
+<p>Azure es la plataforma de servicios en la nube de Microsoft. Ofrece servicios básicos de alojamiento en la nube como máquinas virtuales, servicios avanzados en la nube como el despliegue impulsado por el motor de Kubernetes, aprendizaje en máquina, servicios de bot impulsados por IA y más.
+
+Lanzado por primera vez como Windows Azure a principios de 2010, Microsoft Azure es la respuesta directa de Microsoft al crecimiento de las plataformas AWS de Amazon y Cloud.</p>
+<p>Mientras que Microsoft ofrece alojamiento regular basado en la nube, los principales puntos de venta de Azure son la plataforma de inteligencia artificial, los productos Blockchain y su estrecha colaboración con proveedores empresariales como SAP.</p>
+<br>
+<br>
+<p>En cuanto a los servicios de infraestructura como servicio (IaaS) que Azure proporciona, estos son algunos de los más destacados:</p>
+<ul>
+<li>Máquinas virtuales: Azure te permite crear y gestionar máquinas virtuales para ejecutar tus aplicaciones y sistemas operativos en la nube. Puedes escalar verticalmente (más recursos en la misma máquina virtual) o horizontalmente (más máquinas virtuales) según tus necesidades.</li>
+<li>Almacenamiento en la nube: Azure ofrece almacenamiento en la nube altamente escalable y duradero. Puedes almacenar y acceder a tus archivos, documentos y datos desde cualquier lugar del mundo. Además, hay diferentes tipos de almacenamiento disponibles según tus requerimientos, como almacenamiento de objetos, almacenamiento de archivos y almacenamiento de discos.</li>
+<li>Redes virtuales: Azure te permite crear redes virtuales para conectar tus recursos en la nube de manera segura. Puedes configurar subredes, balanceadores de carga y gateways para tener una infraestructura de red flexible y escalable.</li>
+<li>Copias de seguridad y recuperación ante desastres: Azure te permite realizar copias de seguridad de tus datos y sistemas en la nube, lo que garantiza la disponibilidad y protección de tus aplicaciones en caso de fallos o desastres.</li>
+<li>Servicios de administración: Azure ofrece una serie de servicios de administración, como Azure Monitor, que te permiten supervisar y gestionar tus recursos en la nube de manera eficiente. También puedes automatizar tareas con Azure Automation y usar Azure Resource Manager para administrar y organizar tus recursos</li>
+</ul>
+<br>
+
+![Servicios de Azure](https://www.abast.es/wp-content/uploads/2021/03/img_servicios_azure_2020_2.jpg)
+
+<h2> Documentación de Azure </h2>
+<p> Toda la documentación sobre los servicios que ofrece azure está en este <a href="https://learn.microsoft.com/es-es/azure/?product=popular">enlace</a>.</p>
+
+<p> En él podemos encontrar diferentes servicios como:
+<ul>
+<li> <b>App Service</b>: Crea aplicaciones eficaces en la nube con rapidez para la web y móviles.</li>
+<li> <b>Azure Cognitive Services</b>: Agrega funcionalidades de API inteligentes para habilitar interacciones contextuales.</li>
+<li> <b>Azure Functions</b>: Procesa eventos con código sin servidor.</li>
+<li> <b>Azure Kubernetes Service (AKS)</b>: Simpliifca la implementación, la gestión y las operaciones de Kubernetes.</li>
+<li> <b>Azure OpenAI Service</b>: Aplica modelos de codificación y lenguaje avanzados a una variedad de casos de uso.</li>
+<li> <b>Azure SQL</b>: Familia de SQL moderna para la migración y la modernización de aplicaciones.</li>
+<li> <b>Azure Virtual Desktop</b>: La mejor experiencia de escritorio virtual que se ofrece en Azure.</li>
+<li> <b>Azure Cosmos DB</b>: Base de datos NoSQL rápida con API abiertas para cualquier escala.</li>
+<li> <b>Linux Virtual Machines</b>: Aprovisiona máquinas virtuales para Ubuntu, Red Hat, etc.</li>
+<li> <b>Windows Virtual Machines</b>: Aprovisiona máquinas vituales Windows en cuestión de segundos.</li>
+</ul>
