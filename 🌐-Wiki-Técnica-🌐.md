@@ -290,3 +290,13 @@ Estas áreas pueden afectar a las diferentes etapas de un proyecto (start-up, ex
 
 Lanzado por primera vez como Windows Azure a principios de 2010, Microsoft Azure es la respuesta directa de Microsoft al crecimiento de las plataformas AWS de Amazon y Cloud.</p>
 <p>Mientras que Microsoft ofrece alojamiento regular basado en la nube, los principales puntos de venta de Azure son la plataforma de inteligencia artificial, los productos Blockchain y su estrecha colaboración con proveedores empresariales como SAP.</p>
+
+
+# Ciberseguridad
+
+Zero Day - Problema de seguridad que no tiene una solución concretada
+
+
+
+## Herramientas de seguridad
+<img width="431" alt="image" src="https://github.com/diegodg1332/-gitorrent/assets/131439287/12e9bf3f-747e-4277-bbd9-2834ef7aebc5">
