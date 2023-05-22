@@ -290,13 +290,3 @@ Estas áreas pueden afectar a las diferentes etapas de un proyecto (start-up, ex
 
 Lanzado por primera vez como Windows Azure a principios de 2010, Microsoft Azure es la respuesta directa de Microsoft al crecimiento de las plataformas AWS de Amazon y Cloud.</p>
 <p>Mientras que Microsoft ofrece alojamiento regular basado en la nube, los principales puntos de venta de Azure son la plataforma de inteligencia artificial, los productos Blockchain y su estrecha colaboración con proveedores empresariales como SAP.</p>
-<br>
-<br>
-<p>En cuanto a los servicios de infraestructura como servicio (IaaS) que Azure proporciona, estos son algunos de los más destacados:</p>
-<ul>
-<li>Máquinas virtuales: Azure te permite crear y gestionar máquinas virtuales para ejecutar tus aplicaciones y sistemas operativos en la nube. Puedes escalar verticalmente (más recursos en la misma máquina virtual) o horizontalmente (más máquinas virtuales) según tus necesidades.</li>
-<li>Almacenamiento en la nube: Azure ofrece almacenamiento en la nube altamente escalable y duradero. Puedes almacenar y acceder a tus archivos, documentos y datos desde cualquier lugar del mundo. Además, hay diferentes tipos de almacenamiento disponibles según tus requerimientos, como almacenamiento de objetos, almacenamiento de archivos y almacenamiento de discos.</li>
-<li>Redes virtuales: Azure te permite crear redes virtuales para conectar tus recursos en la nube de manera segura. Puedes configurar subredes, balanceadores de carga y gateways para tener una infraestructura de red flexible y escalable.</li>
-<li>Copias de seguridad y recuperación ante desastres: Azure te permite realizar copias de seguridad de tus datos y sistemas en la nube, lo que garantiza la disponibilidad y protección de tus aplicaciones en caso de fallos o desastres.</li>
-<li>Servicios de administración: Azure ofrece una serie de servicios de administración, como Azure Monitor, que te permiten supervisar y gestionar tus recursos en la nube de manera eficiente. También puedes automatizar tareas con Azure Automation y usar Azure Resource Manager para administrar y organizar tus recursos</li>
-</ul>
