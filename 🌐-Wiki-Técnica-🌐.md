@@ -300,3 +300,8 @@ Zero Day - Problema de seguridad que no tiene una solución concretada
 
 ## Herramientas de seguridad
 <img width="431" alt="image" src="https://github.com/diegodg1332/-gitorrent/assets/131439287/12e9bf3f-747e-4277-bbd9-2834ef7aebc5">
+
+<h1>Tipos de atacantes</h1>
+<ul>
+<li><b>Hackers:</b> Son normalmente informáticos, que quieren descubrir vulnerabilidades de los sistemas por gusto, sin motivación económica ni dañina.</li>
+<li><b>Crackers:</b> Son las personas que rompen la seguridad del sistema con intención maliciosa, para dañarla u obtener beneficios económicos.</li>
