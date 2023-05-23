@@ -301,7 +301,7 @@ Zero Day - Problema de seguridad que no tiene una solución concretada
 ## Herramientas de seguridad
 <img width="431" alt="image" src="https://github.com/diegodg1332/-gitorrent/assets/131439287/12e9bf3f-747e-4277-bbd9-2834ef7aebc5">
 
-<h1>Tipos de atacantes</h1>
+<h2>Tipos de atacantes</h2>
 <ul>
 <li><b>Hackers:</b> Son normalmente informáticos, que quieren descubrir vulnerabilidades de los sistemas por gusto, sin motivación económica ni dañina.</li>
 <li><b>Crackers:</b> Son las personas que rompen la seguridad del sistema con intención maliciosa, para dañarla u obtener beneficios económicos.</li>
@@ -312,7 +312,7 @@ Zero Day - Problema de seguridad que no tiene una solución concretada
 <li><b>Programadores de virus:</b> Estas personas deben ser expertos en programación redes y sistemas., que crean programas dañinos que afectan a aplicaciones y a sistemas.</li>
 <li><b>Carders:</b> Son personas que se dedican a ataques de sistemas de tarjetas como cajeros automáticos.</li>
 </ul>
-<h1>Tipos de ataques</h1>
+<h2>Tipos de ataques</h2>
 <ol>
 <li><b>Ataques de phishing:</b> Consiste en engañar a los usuarios para que revelen información confidencial, como contraseñas o datos personales, mediante el uso de correos electrónicos, mensajes de texto u otras formas de comunicación falsificadas.</li>
 <li><b>Ataques de malware:</b> Se refiere a la distribución de software malicioso, como virus, troyanos, ransomware o spyware, con el objetivo de dañar sistemas, robar información o tomar el control de dispositivos.</li>
