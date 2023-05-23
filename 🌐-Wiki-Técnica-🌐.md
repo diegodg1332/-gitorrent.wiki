@@ -305,3 +305,17 @@ Zero Day - Problema de seguridad que no tiene una solución concretada
 <ul>
 <li><b>Hackers:</b> Son normalmente informáticos, que quieren descubrir vulnerabilidades de los sistemas por gusto, sin motivación económica ni dañina.</li>
 <li><b>Crackers:</b> Son las personas que rompen la seguridad del sistema con intención maliciosa, para dañarla u obtener beneficios económicos.</li>
+<li><b>Sniffers:</b> Son expertos en redes que analizan el trafico de la red, para obtener información extrayéndola de los paquetes que se transmiten por la red.</li>
+<li><b>Lammers:</b> Son gente joven si muchos conocimientos informáticos que se consideran a si mismos hackers y presumen de ello.</li>
+<li><b>Newbie:</b> Son hackers novatos.</li>
+<li><b>Ciberterrorista:</b> Son expertos informáticos que trabajan para países u organizaciones como espías si saboteadores informáticos.</li>
+<li><b>Programadores de virus:</b> Estas personas deben ser expertos en programación redes y sistemas., que crean programas dañinos que afectan a aplicaciones y a sistemas.</li>
+<li><b>Carders:</b> Son personas que se dedican a ataques de sistemas de tarjetas como cajeros automáticos.</li>
+</ul>
+<h1>Tipos de ataques</h1>
+<ul>
+<li><b>Interrupción:</b> Un recurso del sistema o de la red, deja de estar disponible debido al ataque.</li>
+<li><b>Modificación:</b> La información de la que se dispone, es modificada sin autorización y por lo tanto deja de ser válida.</li>
+<li><b>Intercepción:</b> El intruso accede a la información de nuestros equipos, o a la información que enviamos por la red.</li>
+<li><b>Fabricación:</b> Consiste en crear un producto que sea difícil de distinguir del autentico y que es utilizado para hacerse con la información confidencial de los usuarios.</li>
+</ul> 
