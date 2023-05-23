@@ -313,9 +313,13 @@ Zero Day - Problema de seguridad que no tiene una solución concretada
 <li><b>Carders:</b> Son personas que se dedican a ataques de sistemas de tarjetas como cajeros automáticos.</li>
 </ul>
 <h1>Tipos de ataques</h1>
-<ul>
-<li><b>Interrupción:</b> Un recurso del sistema o de la red, deja de estar disponible debido al ataque.</li>
-<li><b>Modificación:</b> La información de la que se dispone, es modificada sin autorización y por lo tanto deja de ser válida.</li>
-<li><b>Intercepción:</b> El intruso accede a la información de nuestros equipos, o a la información que enviamos por la red.</li>
-<li><b>Fabricación:</b> Consiste en crear un producto que sea difícil de distinguir del autentico y que es utilizado para hacerse con la información confidencial de los usuarios.</li>
-</ul> 
+<ol>
+<li><b>Ataques de phishing:</b> Consiste en engañar a los usuarios para que revelen información confidencial, como contraseñas o datos personales, mediante el uso de correos electrónicos, mensajes de texto u otras formas de comunicación falsificadas.</li>
+<li><b>Ataques de malware:</b> Se refiere a la distribución de software malicioso, como virus, troyanos, ransomware o spyware, con el objetivo de dañar sistemas, robar información o tomar el control de dispositivos.</li>
+<li><b>Ataques de fuerza bruta:</b> Implica intentar adivinar contraseñas o claves de cifrado probando una gran cantidad de combinaciones hasta encontrar la correcta.</li>
+<li><b>Ataques de denegación de servicio (DoS):</b> Busca abrumar un sistema o red con una gran cantidad de tráfico o solicitudes, con el propósito de hacer que el servicio sea inaccesible para los usuarios legítimos.</li>
+<li><b>Ataques de inyección de código:</b> Se aprovechan de vulnerabilidades en las aplicaciones web para insertar y ejecutar código malicioso en los sistemas afectados. Un ejemplo común es el ataque de inyección SQL.</li>
+<li><b>Ataques de ingeniería social:</b> Implican la manipulación psicológica de las personas para obtener información confidencial o acceso no autorizado. Puede incluir técnicas como la suplantación de identidad, el pretexting o la manipulación emocional.</li>
+<li><b>Ataques de intercepción de datos:</b> Se refiere a la obtención no autorizada de información durante su transmisión, ya sea en redes inalámbricas sin cifrar o mediante la explotación de vulnerabilidades en protocolos de comunicación.</li>
+<li><b>Ataques de secuestro de sesión:</b> Consisten en robar o secuestrar la sesión de un usuario legítimo para obtener acceso a sus cuentas o datos privados.</li>
+</ol> 
