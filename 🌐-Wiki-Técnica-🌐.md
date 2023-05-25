@@ -301,9 +301,12 @@ Zero Day - Problema de seguridad que no tiene una solución concretada
 <p>El ransomware WannaCry fue hallado por primera vez, según Akamai Technologies, en la región del Sudeste Asiático. Una hora después, el virus WannaCry también fue detectado en Latinoamérica y, al cabo de tres horas, había llegado a Europa Continental y Reino Unido.</p>
 <p>El virus WannaCry afectó, de manera indiscriminada, a hospitales, estaciones de policía, empresas, compañías de servicios, usuarios particulares y mucho más. Su propagación generó pérdidas millonarias.</p>
 <h3>¿Qué es WannaCry?</h3>
-<p>Se trata de un tipo de malware llamado ramsomware.<b>Este potente virus hace que el ordenador encripte todos o la mayoría de los archivos del equipo y, adicionalmente, pide un dinero de rescate, con el fin de desencriptar los datos.</b> No obstante, pagar dicha suma nunca resulta una buena idea, pues menos del 30% de la gente que pagó el rescate obtuvo sus datos de vuelta.</p>
+<p>Se trata de un tipo de malware llamado ramsomware.<b> Este potente virus hace que el ordenador encripte todos o la mayoría de los archivos del equipo y, adicionalmente, pide un dinero de rescate, con el fin de desencriptar los datos.</b> No obstante, pagar dicha suma nunca resulta una buena idea, pues menos del 30% de la gente que pagó el rescate obtuvo sus datos de vuelta.</p>
 <p>La forma en la que opera un ransomware es la siguiente: una vez el virus WannaCry se instala en el ordenador, encripta los archivos del equipo y los convierte de plain text a cyphertext. Entonces, la víctima necesitará una clave criptográfica para poder volver a acceder a sus datos, la cual el atacante promete dar a cambio de pagar un rescate.</p>
-
+<h3>La historia del WannaCry</h3>
+<p>Lo que hizo al malware WannaCry tan dañino y peligroso fue su alta capacidad de propagación. <b>Un componente de tipo gusano</b> logró hacer que el virus se propagara rápida y exponencialmente a lo largo y ancho del mundo.</p>
+<p>El ransomware WannaCry fue descubierto, por primera vez, por la <b>Agencia de Seguridad Nacional (NSA) de los Estados Unidos.</b> Dicha agencia pudo haber reportado el fallo ante Microsoft, pero prefirió ocultar la información para poder usarla como arma, en lo que se conoce como <b>Ataques Nacionales de Estado, con WannaCry.</b></p>
+<p>No obstante, una organización de hackers, conocida como <b>The Shadow Brokers,</b> atacó a la NSA y filtró sus secretos (incluido el virus WannaCry). Fue así como, finalmente, el ransomware o ciberataque WannaCry llegó a las manos de los atacantes el 12 de mayo de 2017, cuya identidad aún es desconocida por las autoridades.</p>
 ## Herramientas de seguridad
 <img width="431" alt="image" src="https://github.com/diegodg1332/-gitorrent/assets/131439287/12e9bf3f-747e-4277-bbd9-2834ef7aebc5">
 
