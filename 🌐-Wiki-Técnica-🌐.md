@@ -296,7 +296,9 @@ Lanzado por primera vez como Windows Azure a principios de 2010, Microsoft Azure
 
 Zero Day - Problema de seguridad que no tiene una solución concretada
 
-
+<h2>¿Qué es Wannacry?</h2>
+<p><b>El 12 de mayo de 2017,</b> se produjo el primer y uno de los más famosos ataques de ransomware a escala global. Más de 230.000 ordenadores en más de 150 países fueron víctima de uno de los tipos de malware más destructivos del mundo.</p>
+<p>El ransomware WannaCry fue hallado por primera vez, según [Akamai Technologies](https://www.akamai.com/newsroom/press-release/akamai-releases-second-quarter-2017-state-of-the-internet-security-report), en la región del Sudeste Asiático. Una hora después, el virus WannaCry también fue detectado en Latinoamérica y, al cabo de tres horas, había llegado a Europa Continental y Reino Unido.</p>
 
 ## Herramientas de seguridad
 <img width="431" alt="image" src="https://github.com/diegodg1332/-gitorrent/assets/131439287/12e9bf3f-747e-4277-bbd9-2834ef7aebc5">
