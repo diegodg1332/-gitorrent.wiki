@@ -307,6 +307,11 @@ Zero Day - Problema de seguridad que no tiene una solución concretada
 <p>Lo que hizo al malware WannaCry tan dañino y peligroso fue su alta capacidad de propagación. <b>Un componente de tipo gusano</b> logró hacer que el virus se propagara rápida y exponencialmente a lo largo y ancho del mundo.</p>
 <p>El ransomware WannaCry fue descubierto, por primera vez, por la <b>Agencia de Seguridad Nacional (NSA) de los Estados Unidos.</b> Dicha agencia pudo haber reportado el fallo ante Microsoft, pero prefirió ocultar la información para poder usarla como arma, en lo que se conoce como <b>Ataques Nacionales de Estado, con WannaCry.</b></p>
 <p>No obstante, una organización de hackers, conocida como <b>The Shadow Brokers,</b> atacó a la NSA y filtró sus secretos (incluido el virus WannaCry). Fue así como, finalmente, el ransomware o ciberataque WannaCry llegó a las manos de los atacantes el 12 de mayo de 2017, cuya identidad aún es desconocida por las autoridades.</p>
+<h3>¿Cómo se detuvo el virus WannaCry?</h3>
+<p><b>El 14 de marzo de 2017,</b> pocos meses antes del ataque con el virus WannaCry, Microsoft desarrolló e hizo público el parche que evita la infección de WannaCry por medio del <b>boletín de seguridad MS-17-010.</b></p>
+<p><b>Marcus Hutchins,</b> un investigador de seguridad informática británico, de 23 años, fue el responsable de detener el ataque de WannaCry en 2017. También conocido como Malware Tech, Hutchins pasó a la historia del hacking como «El Héroe Accidental».</p>
+<p>Hutchins consiguió una muestra del virus y la ejecutó en un entorno virtual con archivos falsos y <b>descubrió que lo que el programa intentaba era conectarse con un dominio web sin registrar.</b> Como parte de su flujo de trabajo, Marcus Hutchins compró el dominio web por el bajo coste de 10,69 USD. Sin saberlo, al comprar dicho dominio, Hutchins detuvo el ataque o ciberataque WannaCry de inmediato. <b>Dicha maniobra se conoce como un Kill Switch.</b></p>
+
 ## Herramientas de seguridad
 <img width="431" alt="image" src="https://github.com/diegodg1332/-gitorrent/assets/131439287/12e9bf3f-747e-4277-bbd9-2834ef7aebc5">
 
