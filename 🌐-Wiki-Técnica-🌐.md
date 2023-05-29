@@ -95,7 +95,25 @@
 <li>Operaciones: Azure Monitor, Azure Automation, Microsoft Power BI, Grafana y Splunk</li>
 <li>Colaboración y comentarios: Wikis de Azure DevOps, Wikis de GitHub, discusiones de GitHub, Microsoft Teams, Slack, Confluence y Stack Overflow</li>
 </ul>
+## Tipos de estructura DevOps
 
+<img width="893" alt="image" src="https://github.com/diegodg1332/-gitorrent/assets/131439287/9a75d60d-a86a-4167-998e-e5f85806d943">
+
+###AIOps
+AIOps, acrónimo de Artificial Intelligence for IT Operations, se refiere a la aplicación de la inteligencia artificial y el aprendizaje automático en la gestión y operación de sistemas de tecnología de la información (TI). Es una disciplina que combina técnicas de análisis de datos, automatización y aprendizaje automático para mejorar la eficiencia y efectividad de las operaciones de TI.
+Algunas de las capacidades clave de AIOps incluyen:
+
+Supervisión y análisis de eventos en tiempo real.
+Detección de anomalías y resolución proactiva de problemas.
+Automatización de tareas y flujos de trabajo.
+Correlación de datos y análisis de causa raíz.
+Generación de informes y visualización de datos para facilitar la toma de decisiones.
+Predicción de tendencias y capacidad de escalado.
+<img width="1025" alt="image" src="https://github.com/diegodg1332/-gitorrent/assets/131439287/06f9f3d4-5f5b-4a37-976d-1a0304f5b763">
+
+### DecSecOps
+DevSecOps es una metodología o enfoque que busca integrar la seguridad (Sec) en todas las etapas del ciclo de vida del desarrollo de software (DevOps). Combina prácticas de desarrollo ágil, colaboración y automatización, con un enfoque centrado en la seguridad, para garantizar que las aplicaciones y sistemas sean seguros desde el inicio y durante todo su ciclo de vida.
+<img width="281" alt="image" src="https://github.com/diegodg1332/-gitorrent/assets/131439287/bcf26e6e-a3ab-4df2-a727-78aea2ff7edf">
 
 
 <br>
